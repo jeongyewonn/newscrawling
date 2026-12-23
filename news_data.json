@@ -1,1206 +1,1201 @@
 [
   {
-    "title": "코스피, 2% 넘게 급락…외국인, 1조원 넘게 '순매도'",
-    "description": "외국인 투자자들의 순매도세가 계속 이어지고 있는 가운데 코스피 지수가 결국 2% 넘게 떨어진 상태로 거래를 끝마쳤다. 외국인 투자자들의 순매도세가 계속 이어지고 있는 가운데 코스피 지수가 결국 2% 넘게...",
-    "date": "Tue, 22 Dec 2026 16:18:00 +0900",
-    "link": "https://www.mediapen.com/news/view/1146544",
+    "title": "코스피, 기관 9600억 원 매수에 반등…5223.44 마감",
+    "description": "민주신문=이한호 기자｜23일 한국거래소에 따르면 코스피는 전 거래일보다 50.03포인트(0.97%) 오른 5223.44에 거래를 마쳤다. 전날 2%대 하락세를 보인 코스피는 하루 만에 반등하며 5200선을 회복했다. 이날...",
+    "date": "Wed, 23 Dec 2026 15:54:00 +0900",
+    "link": "http://www.iminju.net/news/articleView.html?idxno=174599",
     "stocks": [
       {
         "name": "코스피",
         "result": "하락",
-        "change_pct": -2.21,
+        "change_pct": -1.26,
         "prev_close": 5290.34,
-        "curr_close": 5173.41
+        "curr_close": 5223.44
       }
     ]
   },
   {
-    "title": "[마켓H] 산타랠리 기대 남았지만…외국인 매도에 증시 '살얼음판'",
-    "description": "22일 한국거래소에 따르면 코스피지수는 전 거래일보다 116.93포인트(2.21%) 하락한 5173.41에 거래를 마쳤다.... 최근 국내 증시는 인공지능(AI) 인프라 투자에 대한 회의론이 확산하면서 한때 코스피가 4800선까지 후퇴하는 등...",
-    "date": "Tue, 22 Dec 2026 16:18:00 +0900",
-    "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=897222",
-    "stocks": [
-      {
-        "name": "코스피",
-        "result": "하락",
-        "change_pct": -2.21,
-        "prev_close": 5290.34,
-        "curr_close": 5173.41
-      }
-    ]
-  },
-  {
-    "title": "외인 매도 코스피, 2.2% 내린 5173 마감...美 반도체 수출 통제에 '삼전...",
-    "description": "사진=연합뉴스  22일 코스피 지수가 2.21%(116.93) 내린 5173.41로 거래를 마쳤다. 외국인 투자자가 1조1319억원 순매도로 지수를 끌어내렸다. 개인은 1조45억원, 기관은 63억원 매수 우위였다. 반도체 업종은 미국...",
-    "date": "Tue, 22 Dec 2026 16:18:00 +0900",
-    "link": "http://www.opinionnews.co.kr/news/articleView.html?idxno=148736",
+    "title": "&quot;삼성전자 웃었다&quot;...반도체 수출통제 우려 속 코스피 상승 마감",
+    "description": "한국거래소 서울사옥 로비 전경.ⓒ국제뉴스 23일 코스피지수는 전 거래일보다 50.03포인트(0.97%) 오른 5223.... 53에 마감해 코스피와 상반된 흐름을 보였다. 이날 증시 반등에도 불구하고 시장 안팎에서는 미국발...",
+    "date": "Wed, 23 Dec 2026 15:54:00 +0900",
+    "link": "https://www.gukjenews.com/news/articleView.html?idxno=3791241",
     "stocks": [
       {
         "name": "삼성전자",
-        "result": "하락",
-        "change_pct": -3.61,
-        "prev_close": 185600.0,
-        "curr_close": 178900.0
-      }
-    ]
-  },
-  {
-    "title": "삼성전자·SK하이닉스 주가 급락에도 공매도 67% 감소…외국인 매도 주...",
-    "description": "외국인의 코스피 현물 순매도 규모는 1조원을 넘어섰다. 22일 한국거래소에 따르면 이날 정규장 공매도... 삼성전자와 SK하이닉스의 공매도 거래대금 감소가 코스피 공매도 축소에 상당한 영향을 미쳤다....",
-    "date": "Tue, 22 Dec 2026 16:18:00 +0900",
-    "link": "https://www.topstarnews.net/news/articleView.html?idxno=16307025",
-    "stocks": [
-      {
-        "name": "삼성전자",
-        "result": "하락",
-        "change_pct": -3.61,
-        "prev_close": 185600.0,
-        "curr_close": 178900.0
-      },
-      {
-        "name": "SK하이닉스",
-        "result": "하락",
-        "change_pct": -5.21,
-        "prev_close": 1247000.0,
-        "curr_close": 1182000.0
-      }
-    ]
-  },
-  {
-    "title": "“이번엔 바닥이겠지, 돈 좀 빌릴게요”…연말 반등에 베팅한 빚투 개미...",
-    "description": "코스피가 급락하기 직전인 지난 10일(24조9821억원) 대비 8536억원(3.42%) 늘어난 규모다. 신용거래융자 잔액은 투자자가 증권사에서 돈을 빌려 주식을 매수한 뒤 아직 상환하지 않은 금액으로, 통상 개인투자자들의...",
-    "date": "Tue, 22 Dec 2026 16:16:00 +0900",
-    "link": "https://www.mk.co.kr/article/12240431",
-    "stocks": [
-      {
-        "name": "코스피",
-        "result": "하락",
-        "change_pct": -2.21,
-        "prev_close": 5290.34,
-        "curr_close": 5173.41
-      }
-    ]
-  },
-  {
-    "title": "코스피, 美 대중 반도체 규제법 통과에 5100선 마감",
-    "description": "인더스트리뉴스 김수련 기자  코스피가 미국의 대중국 반도체 수출통제 강화 법안 통과에 2% 넘게 하락해 5100선에서 장을 마쳤다. 22일 한국거래소에 따르면, 코스피지수는 이날 오후 3시 30분 기준 전장(5290.34)...",
-    "date": "Tue, 22 Dec 2026 16:16:00 +0900",
-    "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=92048",
-    "stocks": [
-      {
-        "name": "코스피",
-        "result": "하락",
-        "change_pct": -2.21,
-        "prev_close": 5290.34,
-        "curr_close": 5173.41
-      }
-    ]
-  },
-  {
-    "title": "원·달러 환율 6.9원 오른 1339.3원…장중 1340원 터치",
-    "description": "이날 코스피는 전 거래일보다 2.21% 하락한 5173.41에 마감했다. 외국인은 유가증권시장에서 1조1319억원어치를 순매도했다. 원·엔 재정환율은 전 거래일보다 5.39원 오른 100엔당 828.49원을 기록했다.",
-    "date": "Tue, 22 Dec 2026 16:15:00 +0900",
-    "link": "https://www.kado.net/news/articleView.html?idxno=2093159",
-    "stocks": [
-      {
-        "name": "코스피",
-        "result": "하락",
-        "change_pct": -2.21,
-        "prev_close": 5290.34,
-        "curr_close": 5173.41
-      }
-    ]
-  },
-  {
-    "title": "코스피 2.2%↓·5173 마감…삼전닉스 3~5% 하락",
-    "description": "마감 시황코스피 2.21% 내린 5173.41 외국인 13거래일 연속 총 13.8조 '팔자' 글로벌 위험 회피에 반도체 투심 위축 코스닥 1.97% 내린 744.27 22일 코스피가 2.21% 내린 5173.41포인트에 마감했다. 외국인이 13거래일 연속...",
-    "date": "Tue, 22 Dec 2026 16:15:00 +0900",
-    "link": "https://www.nocutnews.co.kr/news/6625684?utm_source=naver&utm_medium=article&utm_campaign=20261222161452",
-    "stocks": [
-      {
-        "name": "코스피",
-        "result": "하락",
-        "change_pct": -2.21,
-        "prev_close": 5290.34,
-        "curr_close": 5173.41
-      }
-    ]
-  },
-  {
-    "title": "외국인 13거래일째 '팔자'…코스피 2.21% 하락한 5173.41 마감",
-    "description": "미국의 대중 반도체 수출규제 강화 우려 속에 외국인이 1조원 넘게 주식을 내다 팔면서 22일 코스피가 5200선을 내줬다. 이날 코스피는 전 거래일보다 116.93포인트(2.21%) 떨어진 5173.41에 장을 마쳤다. 전장보다...",
-    "date": "Tue, 22 Dec 2026 16:15:00 +0900",
-    "link": "https://www.kado.net/news/articleView.html?idxno=2093155",
-    "stocks": [
-      {
-        "name": "코스피",
-        "result": "하락",
-        "change_pct": -2.21,
-        "prev_close": 5290.34,
-        "curr_close": 5173.41
-      }
-    ]
-  },
-  {
-    "title": "[강동형 칼럼] 배당소득 분리과세, 신청하면 오히려 손해 볼 수도",
-    "description": "코스피·코스닥 상장사 중 2024 사업연도보다 배당이 줄지 않고, 배당성향 40% 이상이거나 배당성향 25% 이상이면서 이익배당금액이 전년 대비 10% 이상 증가한 기업이 대상이다. 배당성향은 회사가 번 순이익 중...",
-    "date": "Tue, 22 Dec 2026 16:14:00 +0900",
-    "link": "http://www.financialreview.co.kr/news/articleView.html?idxno=47406",
-    "stocks": [
-      {
-        "name": "코스피",
-        "result": "하락",
-        "change_pct": -2.21,
-        "prev_close": 5290.34,
-        "curr_close": 5173.41
-      }
-    ]
-  },
-  {
-    "title": "美 반도체 수출통제에 코스피 5100선 후퇴…외인 1.1조 '팔자'",
-    "description": "코스피가 미국의 대중 반도체 수출통제 강화 여파에 5100선으로 후퇴했다. 외국인 투자자들의 매도 공세에 삼성전자와 SK하이닉스가 동반 약세를 보이며 지수를 끌어내렸다. 22일 한국거래소에 따르면 코스피...",
-    "date": "Tue, 22 Dec 2026 16:14:00 +0900",
-    "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=907708",
-    "stocks": [
-      {
-        "name": "삼성전자",
-        "result": "하락",
-        "change_pct": -3.61,
-        "prev_close": 185600.0,
-        "curr_close": 178900.0
-      },
-      {
-        "name": "SK하이닉스",
-        "result": "하락",
-        "change_pct": -5.21,
-        "prev_close": 1247000.0,
-        "curr_close": 1182000.0
-      }
-    ]
-  },
-  {
-    "title": "원/달러 환율, 연말 1330~1360원 박스권 전망",
-    "description": "코스피는 전 거래일보다 2.21% 하락한 5173.41에 마감했고, 외국인 투자자는 유가증권시장에서 1조1319억원을 순매도했다. 달러인덱스도 상승세를 보였다. 이날 오후 3시31분 기준 달러인덱스는 106.28로 전날 106.16보다...",
-    "date": "Tue, 22 Dec 2026 16:14:00 +0900",
-    "link": "http://www.issuenbiz.com/news/articleView.html?idxno=82913",
-    "stocks": [
-      {
-        "name": "코스피",
-        "result": "하락",
-        "change_pct": -2.21,
-        "prev_close": 5290.34,
-        "curr_close": 5173.41
-      }
-    ]
-  },
-  {
-    "title": "(마감시황) 코스피, 美 대중 반도체 규제 강화 우려에 2%대 하락…5,200선...",
-    "description": "9원 상승 코스피는 22일 전장 대비 116.93포인트(2.21%) 내린 5,173.41에 거래를 마쳤다. [사진=뉴스1] [뉴스투데이=김선아 기자] 코스피지수가 미국의 대중 반도체 수출 규제 강화 우려에 2% 넘게 급락하며 5,200선을...",
-    "date": "Tue, 22 Dec 2026 16:12:00 +0900",
-    "link": "https://www.news2day.co.kr/article/20261222500259",
-    "stocks": [
-      {
-        "name": "코스피",
-        "result": "하락",
-        "change_pct": -2.21,
-        "prev_close": 5290.34,
-        "curr_close": 5173.41
-      }
-    ]
-  },
-  {
-    "title": "코스피, 외인 매도세에 낙폭 커져…2% 내린 5170선 마감",
-    "description": "코스피가 외국인 매도세에 낙폭을 키우며 2거래일 만에 5200선을 재차 하회했다. 22일 한국거래소에 따르면 코스피 지수는 전 거래일 대비 2.21%%(116.93포인트) 하락한 5173.41로 장을 마쳤다. 코스피는 전 거래일...",
-    "date": "Tue, 22 Dec 2026 16:12:00 +0900",
-    "link": "https://www.g-enews.com/view.php?ud=202612221553394698923c501012_1",
-    "stocks": [
-      {
-        "name": "코스피",
-        "result": "하락",
-        "change_pct": -2.21,
-        "prev_close": 5290.34,
-        "curr_close": 5173.41
-      }
-    ]
-  },
-  {
-    "title": "코스피, 2%대 하락 마감…美반도체 수출통제법 불똥 우려(종합)",
-    "description": "97%↓ (서울=연합뉴스) 이지헌 기자 = 투자자들이 미국의 반도체 수출통제 법안 통과에 따른 국내 반도체 업계 여파를 주시하면서 코스피가 22일 2% 넘게 하락했다. 이날 유가증권시장에서 코스피는 전장보다 116....",
-    "date": "Tue, 22 Dec 2026 16:12:00 +0900",
-    "link": "https://www.yna.co.kr/view/AKR20261222137751008?input=1195m",
-    "stocks": [
-      {
-        "name": "코스피",
-        "result": "하락",
-        "change_pct": -2.21,
-        "prev_close": 5290.34,
-        "curr_close": 5173.41
-      }
-    ]
-  },
-  {
-    "title": "코스피, 전날 상승분 반납…美 반도체 규제에 5170선 추락",
-    "description": "［뉴시안= 조은주 기자］코스피가 미국의 대중국 반도체 수출통제 강화 우려와 외국인의 1조원대... 22일 한국거래소에 따르면 코스피는 전 거래일보다 116.93포인트(2.21%) 내린 5173.41에 거래를 마쳤다. 지수는...",
-    "date": "Tue, 22 Dec 2026 16:12:00 +0900",
-    "link": "https://www.newsian.co.kr/news/articleView.html?idxno=103665",
-    "stocks": [
-      {
-        "name": "코스피",
-        "result": "하락",
-        "change_pct": -2.21,
-        "prev_close": 5290.34,
-        "curr_close": 5173.41
-      }
-    ]
-  },
-  {
-    "title": "증권업 지수 코스피 앞질렀다…중소형 증권사 재평가 기대",
-    "description": "글로벌 증시가 반등하면서 국내 증권업종이 코스피를 웃도는 상승세를 나타낸 가운데 중소형 증권사에 대한 투자 관심이 커지고 있다. 유안타증권 우도형 연구원은  22일 보고서에서 증권업 지수가 코스피 대비 초과...",
-    "date": "Tue, 22 Dec 2026 16:10:00 +0900",
-    "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516799",
-    "stocks": [
-      {
-        "name": "코스피",
-        "result": "하락",
-        "change_pct": -2.21,
-        "prev_close": 5290.34,
-        "curr_close": 5173.41
-      }
-    ]
-  },
-  {
-    "title": "느닷없는 '단종레' 상폐론…혼란만 키웠다",
-    "description": "코스피가 2% 넘게 하락 마감한 22일 서울 중구 하나은행 딜링룸에 코스피 지수가 표시되고 있다. 이날 코스피는 전장보다 116.93포인트(-2.21%) 내린 5173.41에 마감했다. (사진=연합뉴스) 상장 7개월…현행 상폐 요건 충족 안...",
-    "date": "Tue, 22 Dec 2026 16:10:00 +0900",
-    "link": "https://www.edaily.co.kr/News/Read?newsId=04690406645681144&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-    "stocks": [
-      {
-        "name": "코스피",
-        "result": "하락",
-        "change_pct": -2.21,
-        "prev_close": 5290.34,
-        "curr_close": 5173.41
-      }
-    ]
-  },
-  {
-    "title": "GS, '고점 대비 반토막'···내년 영업이익도 급감 전망",
-    "description": "GS 주가는 최근 3개월간 37.8% 급락하며 같은 기간 코스피 대비 13.3%포인트 낮은 수익률을 기록했다. 이로 인해 순자산가치(NAV) 대비 할인율은 64.6%까지 벌어진 상태다. 박 연구원은 목표주가 산정 시 NAV 할인율 52.0...",
-    "date": "Tue, 22 Dec 2026 16:08:00 +0900",
-    "link": "http://www.koreastocknews.com/news/articleView.html?idxno=123019",
-    "stocks": [
-      {
-        "name": "코스피",
-        "result": "하락",
-        "change_pct": -2.21,
-        "prev_close": 5290.34,
-        "curr_close": 5173.41
-      }
-    ]
-  },
-  {
-    "title": "미 반도체 수출통제 우려…코스피, 2%대 급락",
-    "description": "뉴스토마토 = 김현경 기자 |  코스피가 미국의 대중국 반도체 수출통제 강화 우려에 2%대 급락... 22일 한국거래소에 따르면 코스피는 전 거래일보다 116.93포인트(2.21%) 내린 5173.41에 장을 마쳤습니다....",
-    "date": "Tue, 22 Dec 2026 16:08:00 +0900",
-    "link": "http://www.newstomato.com/ReadNews.aspx?no=1325098&inflow=N",
-    "stocks": [
-      {
-        "name": "코스피",
-        "result": "하락",
-        "change_pct": -2.21,
-        "prev_close": 5290.34,
-        "curr_close": 5173.41
-      }
-    ]
-  },
-  {
-    "title": "반도체는 호황이라는데, 우리 집 살림은 왜 팍팍할까",
-    "description": "다만 지방과 골목상권의 회복 지연, 금리 상승에 따른 이자 부담 등은 소비 회복을 제약할 요인으로 지목했다. 세 차례의 '성장전략'…정부가 바꾼 정책의 이름 이번 발표에서 주목할 대목은 정부가 경제정책의 명칭을...",
-    "date": "Tue, 22 Dec 2026 16:18:00 +0900",
-    "link": "https://www.the-pr.co.kr/news/articleView.html?idxno=63870",
-    "stocks": [
-      {
-        "name": "코스피",
-        "result": "하락",
-        "change_pct": -2.21,
-        "prev_close": 5290.34,
-        "curr_close": 5173.41
-      }
-    ]
-  },
-  {
-    "title": "중견기업계, 내년 정부 경제정책에 '환영'…&quot;산업 성장 기여할 것&quot;",
-    "description": "기업당 50억원까지 공급망안정화기금 특별한도를 상향하고, 최대 2.4%의 공급망 상생금융 대출 우대금리를 적용하기로 한 것에 대해서도 “기업의 인센티브를 높임으로써 기업 간 협력에 기반한 경제 안보의 장기적인...",
-    "date": "Tue, 22 Dec 2026 16:17:00 +0900",
-    "link": "https://www.edaily.co.kr/News/Read?newsId=04752726645681144&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-    "stocks": [
-      {
-        "name": "코스피",
-        "result": "하락",
-        "change_pct": -2.21,
-        "prev_close": 5290.34,
-        "curr_close": 5173.41
-      }
-    ]
-  },
-  {
-    "title": "내년 채권시장 심리 호전…유가 하락·물가 안정 기대 영향",
-    "description": "2p 상승했다&quot;며 &quot;향후 기준금리 경로 등 대내외 불확실성이 상존하나, 국제유가 하락 및 물가 안정 기대... 상승(금리 하락)할 것으로 기대하고 채권시장 심리가 양호함을 의미한다. 반대로 100 이하면 채권시장...",
-    "date": "Tue, 22 Dec 2026 16:16:00 +0900",
-    "link": "http://www.efnews.co.kr/news/articleView.html?idxno=135003",
-    "stocks": [
-      {
-        "name": "코스피",
-        "result": "하락",
-        "change_pct": -2.21,
-        "prev_close": 5290.34,
-        "curr_close": 5173.41
-      }
-    ]
-  },
-  {
-    "title": "Sh수협은행, 대학 강단에 금융 AI 실무 접목…미래 금융인재 키운다",
-    "description": "신용·시장·금리·유동성 위험과 BIS 자기자본비율 산출 등 은행의 주요 리스크관리 업무도 분야별 실무자가 직접 가르쳤다. 지난 18일 종강과 함께 수강생 전원에게 수료증이 전달됐으며, 우수학생 4명에게는...",
-    "date": "Tue, 22 Dec 2026 16:16:00 +0900",
-    "link": "https://www.e-science.co.kr/news/articleView.html?idxno=142904",
-    "stocks": [
-      {
-        "name": "코스피",
-        "result": "하락",
-        "change_pct": -2.21,
-        "prev_close": 5290.34,
-        "curr_close": 5173.41
-      }
-    ]
-  },
-  {
-    "title": "AI가 키운 미국 경제, 물가도 밀어 올린다…고금리 장기화 우려",
-    "description": "물가가 안정 목표에 도달하는 시점이 늦어질 경우 연준이 기준금리를 빠르게 인하하기 어려워질 수 있다는 의미다. 시장의 금리 인하 기대와 달리 고금리 환경이 장기화할 가능성도 배제하기 어렵다는 분석이다. 특히 AI...",
-    "date": "Tue, 22 Dec 2026 16:16:00 +0900",
-    "link": "https://www.thepublic.kr/news/articleView.html?idxno=332701",
-    "stocks": [
-      {
-        "name": "코스피",
-        "result": "하락",
-        "change_pct": -2.21,
-        "prev_close": 5290.34,
-        "curr_close": 5173.41
-      }
-    ]
-  },
-  {
-    "title": "5대 은행 대출 한도 1조5000억원 여유…새해 숨통 트이나",
-    "description": "내년 대출 한도 재설정으로 실수요자의 자금 조달에 숨통이 트일 전망이지만, 높은 대출금리는 여전히... 대출금리 상승도 실수요자에게 부담이다. 지난 15일 기준 5대 은행의 변동형 주택담보대출 금리는 연 4.47~6.51...",
-    "date": "Tue, 22 Dec 2026 16:16:00 +0900",
-    "link": "http://www.dailypop.kr/news/articleView.html?idxno=106085",
-    "stocks": [
-      {
-        "name": "코스피",
-        "result": "하락",
-        "change_pct": -2.21,
-        "prev_close": 5290.34,
-        "curr_close": 5173.41
-      }
-    ]
-  },
-  {
-    "title": "이형일 &quot;가난 대물림 끊었듯 격차 대물림 끊겠다&quot;…내년 민생금융에 3.7...",
-    "description": "저신용·저소득층 약 40만 명에게 100만 원을 연 4.5% 금리, 10년 분할상환 조건으로 6천억 원 규모 공급하며, 월 상환 부담은 1만 원 수준입니다. 원칙적으로 소득 3천500만 원 이하가 대상이며, 성실 상환 시 3~4%대 금리의...",
-    "date": "Tue, 22 Dec 2026 16:16:00 +0900",
-    "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4126547",
-    "stocks": [
-      {
-        "name": "코스피",
-        "result": "하락",
-        "change_pct": -2.21,
-        "prev_close": 5290.34,
-        "curr_close": 5173.41
-      }
-    ]
-  },
-  {
-    "title": "떼일 돈 걱정하는 채권시장, 대박 기대하는 증시…AI 셈법 갈렸다",
-    "description": "가산금리를 요구했다. 미국 월스트리트저널(WSJ)은 21일(현지 시간) 이 같은 온도 차가 주식과 회사채의 서로... 이 금리 차를 가산금리라고 한다. 기업이 빚을 갚지 못할 위험 등을 감수하는 대가로 투자자가 국채...",
-    "date": "Tue, 22 Dec 2026 16:15:00 +0900",
-    "link": "https://www.newsis.com/view/NISX20261222_0003919714",
-    "stocks": [
-      {
-        "name": "코스피",
-        "result": "하락",
-        "change_pct": -2.21,
-        "prev_close": 5290.34,
-        "curr_close": 5173.41
-      }
-    ]
-  },
-  {
-    "title": "PFCT, 저축은행 연계대출 5508억원 공급…절반 이상 신용평점 하위 10%에",
-    "description": "대환대출 고객 금리 평균 3.84%p 낮아져 아주경제=김지윤 기자 yoon0930@ajunews.com 온라인투자연계금융업체... 전체 대출의 97.5%가 민간중금리대출 요건을 충족했으며 공급액의 57.5%는 신용평점 하위 10%(KCB 기준...",
-    "date": "Tue, 22 Dec 2026 16:14:00 +0900",
-    "link": "https://www.ajunews.com/view/20261222161239054",
-    "stocks": [
-      {
-        "name": "코스피",
-        "result": "하락",
-        "change_pct": -2.21,
-        "prev_close": 5290.34,
-        "curr_close": 5173.41
-      }
-    ]
-  },
-  {
-    "title": "자본시장연구원, 신임 부원장에 백인석 선임연구위원 선임",
-    "description": "연구 분야는 단기자금시장과 채권시장, 거시금융, 자산가격 등이다. 금융위원회 지표금리 개선 추진단 전문가위원과 한국예탁결제원 중요지표관리위원 등을 역임했으며 현재 한국은행 통화정책자문위원을 맡고 있다.",
-    "date": "Tue, 22 Dec 2026 16:14:00 +0900",
-    "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450866",
-    "stocks": [
-      {
-        "name": "코스피",
-        "result": "하락",
-        "change_pct": -2.21,
-        "prev_close": 5290.34,
-        "curr_close": 5173.41
-      }
-    ]
-  },
-  {
-    "title": "[ETF 시황] 반도체株 하락에 인버스 ETF 10%대↑…방산도 '강세'",
-    "description": "반면 'KODEX CD금리액티브(합성)'에서 280억원이 순유출됐다. 이어 'KODEX 코스닥150레버리지'(228억원), 'ACE 200'(207억원), 'TIGER 머니마켓액티브'(202억원), 'HANARO Fn K-반도체'(183억원) 등에서도 자금이 빠져나갔다",
-    "date": "Tue, 22 Dec 2026 16:13:00 +0900",
-    "link": "https://www.newspim.com/news/view/20261222001000",
-    "stocks": [
-      {
-        "name": "코스피",
-        "result": "하락",
-        "change_pct": -2.21,
-        "prev_close": 5290.34,
-        "curr_close": 5173.41
-      }
-    ]
-  },
-  {
-    "title": "한은 &quot;금리 1%p 오르면, 3년 뒤 이자 부담 큰 기업 자산 2.9% 줄어&quot;",
-    "description": "화이트페이퍼, WHITEPAPER한국은행 BOK 이슈노트 기업 대차대조표를 통한 금리상승의 파급효과: 재무영향과 실물·금융 반응을 중심으로. (자료=한은) 금리가 1%포인트(p) 오르면 이자비용이 이자수익보다 더 늘어난 기업...",
-    "date": "Tue, 22 Dec 2026 16:12:00 +0900",
-    "link": "http://www.whitepaper.co.kr/news/articleView.html?idxno=269985",
-    "stocks": [
-      {
-        "name": "코스피",
-        "result": "하락",
-        "change_pct": -2.21,
-        "prev_close": 5290.34,
-        "curr_close": 5173.41
-      }
-    ]
-  },
-  {
-    "title": "서울시, 신혼부부 6만4000가구에 ‘전셋집 이자’ 4420억원 지원…토스...",
-    "description": "4% 금리로 대출받는 경우 서울시가 연 2%p를 지원하면 연간 이자 부담은 1200만원에서 600만원으로 줄어든다. 이를 통해 기본 지원기간 4년 동안 약 2400만원의 이자를 절감할 수 있다. 또 자녀를 출산하면 추가 금리...",
-    "date": "Tue, 22 Dec 2026 16:12:00 +0900",
-    "link": "https://swtvnews.com/news/newsview.php?ncode=1065592428671122",
-    "stocks": [
-      {
-        "name": "코스피",
-        "result": "하락",
-        "change_pct": -2.21,
-        "prev_close": 5290.34,
-        "curr_close": 5173.41
-      }
-    ]
-  },
-  {
-    "title": "中국채 금리 1.5% '사상 최저'…'잃어버린 30년' 日 따라가나",
-    "description": "중국의 10년 만기 국채 금리가 1.5% 수준으로 사상 최저치까지 떨어지면서 '잃어버린 30년'을 기록한 일본의... 21일(현지시간) 미 경제전문매체 CNBC방송에 따르면 중국의 10년 만기 국채 금리는 최근 1.5% 수준까지 떨어졌다....",
-    "date": "Tue, 22 Dec 2026 16:08:00 +0900",
-    "link": "https://view.asiae.co.kr/article/2026122215593520323",
-    "stocks": [
-      {
-        "name": "코스피",
-        "result": "하락",
-        "change_pct": -2.21,
-        "prev_close": 5290.34,
-        "curr_close": 5173.41
-      }
-    ]
-  },
-  {
-    "title": "[2027 중국전망] 강달러 속 20개월째 강위안화, &quot;당분간 추세 지속&quot; 한은...",
-    "description": "위안화 환율은 2025년 4월 9일 7.3498위안에서 올해 12월 14일 6.6877위안으로 하락(위안화 강세), 20개월째 위안화 절상 흐름이 이어지고 있다. 달러화와 위안화가 동반 강세를 보이는 것은 중국이 2015년 위안화 환율 결정...",
-    "date": "Tue, 22 Dec 2026 16:18:00 +0900",
-    "link": "https://www.newspim.com/news/view/20261222001018",
-    "stocks": [
-      {
-        "name": "코스피",
-        "result": "하락",
-        "change_pct": -2.21,
-        "prev_close": 5290.34,
-        "curr_close": 5173.41
-      }
-    ]
-  },
-  {
-    "title": "[오늘의금시세] 오후 금값시세 5회 연속 구매가 하락…국제금값 3600달러...",
-    "description": "원·달러 환율이 상승했지만 국제 귀금속 시장에서는 금과 은, 백금, 팔라듐이 일제히 약세를... ○ 환율 상승에도 금값 하락…미국 물가지표 주목 오후 4시 2분 원·달러 환율은 1340.99원으로 전일 종가보다...",
-    "date": "Tue, 22 Dec 2026 16:08:00 +0900",
-    "link": "https://www.topstarnews.net/news/articleView.html?idxno=16307015",
-    "stocks": [
-      {
-        "name": "코스피",
-        "result": "하락",
-        "change_pct": -2.21,
-        "prev_close": 5290.34,
-        "curr_close": 5173.41
-      }
-    ]
-  },
-  {
-    "title": "코스피, 美 반도체 수출규제 우려에 '5200선 이탈'…코스닥 1.97%↓",
-    "description": "94%), 반도체와반도체장비(-4.46%), 석유와가스(-2.91%), 전기유틸리티(-2.77%)가 위치했다. 한편 이날 오후 3시30분 종가 기준 서울 외환시장에서 원·달러 환율은 전 거래일 대비 6.9원 오른 1339.3원에 마감했다.",
-    "date": "Tue, 22 Dec 2026 16:08:00 +0900",
-    "link": "http://www.newsprime.co.kr/news/article.html?no=760355",
-    "stocks": [
-      {
-        "name": "코스피",
-        "result": "하락",
-        "change_pct": -2.21,
-        "prev_close": 5290.34,
-        "curr_close": 5173.41
-      }
-    ]
-  },
-  {
-    "title": "美 반도체 수출통제 강화에 코스피 2%대 급락...삼전·닉스 직격탄",
-    "description": "삼성전자 3.61%·SK하이닉스 5.21% 하락...외국인 1조1천억원대 순매도 원·달러 환율 6.9원 오른 1,339.3원...... 외국인 투자자들이 삼성전자와 SK하이닉스를 중심으로 대규모 매도에 나선 가운데 원·달러 환율도...",
-    "date": "Tue, 22 Dec 2026 16:08:00 +0900",
-    "link": "https://www.m-economynews.com/news/article.html?no=74712",
-    "stocks": [
-      {
-        "name": "삼성전자",
-        "result": "하락",
-        "change_pct": -3.61,
-        "prev_close": 185600.0,
-        "curr_close": 178900.0
-      },
-      {
-        "name": "SK하이닉스",
-        "result": "하락",
-        "change_pct": -5.21,
-        "prev_close": 1247000.0,
-        "curr_close": 1182000.0
-      }
-    ]
-  },
-  {
-    "title": "코스피, 외인 1조 '팔자'에 5200선 하회",
-    "description": "27에 마감하며 750선을 내줬다. 외국인과 기관이 각각 1495억원, 1499억원어치를 순매도했다. 개인은 3169억원어치를 순매수했다. 서울 외환시장에서 원·달러 환율은 전 거래일보다 6.9원 오른 1,339.3원을 기록했다.",
-    "date": "Tue, 22 Dec 2026 16:08:00 +0900",
-    "link": "https://www.cstimes.com/news/articleView.html?idxno=732974",
-    "stocks": [
-      {
-        "name": "코스피",
-        "result": "하락",
-        "change_pct": -2.21,
-        "prev_close": 5290.34,
-        "curr_close": 5173.41
-      }
-    ]
-  },
-  {
-    "title": "한텍 1만6770원 마감…북미 열교환기 계약액 288억7200만원으로 정정",
-    "description": "원화 계약액은 달러 표시 금액에 계약일의 환율을 적용한 금액이다. 열교환기는 화공 플랜트 등에서 유체 사이의 열을 전달하는 설비다. 한텍은 압력용기와 초저온 탱크 등도 주문에 맞춰 생산한다. 이번...",
-    "date": "Tue, 22 Dec 2026 16:06:00 +0900",
-    "link": "https://www.job-post.co.kr/news/articleView.html?idxno=247179",
-    "stocks": [
-      {
-        "name": "코스피",
-        "result": "하락",
-        "change_pct": -2.21,
-        "prev_close": 5290.34,
-        "curr_close": 5173.41
-      }
-    ]
-  },
-  {
-    "title": "[전망] 2027년 채권 전망, 매파·비둘기파의 분수령은 '반도체 성과급'",
-    "description": "미래대응기금·연기금 자금 집행, 세계국채지수(WGBI) 편입 후속 자금 유입, 환율 안정이 맞물리며 외국인의... 부담 ▲환율(원/달러 1400원대 진입 시 물가 상방 압력) 등이 공통으로 꼽힌다. 관전 포인트 2027년 채권시장의...",
-    "date": "Tue, 22 Dec 2026 16:06:00 +0900",
-    "link": "https://www.polinews.co.kr/news/articleView.html?idxno=751427",
-    "stocks": [
-      {
-        "name": "코스피",
-        "result": "하락",
-        "change_pct": -2.21,
-        "prev_close": 5290.34,
-        "curr_close": 5173.41
-      }
-    ]
-  },
-  {
-    "title": "대전 대덕구의회, 구청장 불참 사과 요구",
-    "description": "김찬술 구청장은 &quot;대덕e로움은 고물가와 경기침체로 어려움을 겪는 주민들의 가계 부담을 덜고 지역 소상공인에게 실질적인 도움을 줄 수 있는 민생 정책&quot;이라며 &quot;국회에서도 여야가 사업의 필요성에 공감해 지원을...",
-    "date": "Tue, 22 Dec 2026 16:19:00 +0900",
-    "link": "https://www.nocutnews.co.kr/news/6625691?utm_source=naver&utm_medium=article&utm_campaign=20261222161851",
-    "stocks": [
-      {
-        "name": "코스피",
-        "result": "하락",
-        "change_pct": -2.21,
-        "prev_close": 5290.34,
-        "curr_close": 5173.41
-      }
-    ]
-  },
-  {
-    "title": "충남경자구역 부활…충청 첨단산업벨트 탄력",
-    "description": "앞서 충남에선 부동산 경기 침체로 한국토지주택공사(LH·아산 인주지구) 등이 사업을 포기하고 대체 사업자를 확보하지 못해 2014년 지정이 해제된 바도 있다. A 교수는 &quot;대기업에 맞춰 협력기업의 투자 확약을...",
-    "date": "Tue, 22 Dec 2026 16:14:00 +0900",
-    "link": "https://www.ggilbo.com/news/articleView.html?idxno=1201175",
-    "stocks": [
-      {
-        "name": "코스피",
-        "result": "하락",
-        "change_pct": -2.21,
-        "prev_close": 5290.34,
-        "curr_close": 5173.41
-      }
-    ]
-  },
-  {
-    "title": "강원건설협회, 도내 6개 시·군에 이웃돕기 성금 6,000만원 기탁",
-    "description": "최상순 대한건설협회 강원특별자치도회장은 “건설경기 침체로 어려운 여건 속에서도 회원사들이 한마음으로 모은 정성이 소외된 이웃들의 따뜻한 겨울나기에 보탬이 되길 바란다”며 “내년에도 다양한 사회 환원...",
-    "date": "Tue, 22 Dec 2026 16:13:00 +0900",
-    "link": "https://www.kwnews.co.kr/article/20261222501304",
-    "stocks": [
-      {
-        "name": "코스피",
-        "result": "하락",
-        "change_pct": -2.21,
-        "prev_close": 5290.34,
-        "curr_close": 5173.41
-      }
-    ]
-  },
-  {
-    "title": "정부, 공공기관 이전 발표 앞두고 ‘지방성장 청사진’…TK 실익 확보 관...",
-    "description": "침체된 지역 건설경기와 내수 활성화를 위한 대책도 추진한다. 노후 사회간접자본(SOC) 정비 등 공공투자를 확대하고 지방 미분양 주택 해소를 위한 지원 방안을 마련한다. 지역 소비 활성화를 위해 지역사랑상품권 발행...",
-    "date": "Tue, 22 Dec 2026 16:02:00 +0900",
-    "link": "https://www.kbmaeil.com/article/20261222500633",
-    "stocks": [
-      {
-        "name": "코스피",
-        "result": "하락",
-        "change_pct": -2.21,
-        "prev_close": 5290.34,
-        "curr_close": 5173.41
-      }
-    ]
-  },
-  {
-    "title": "[사설] 인천 제물포구 '산업위기 선제대응' 지정 다행",
-    "description": "그런데도 건설 경기 장기 침체를 비롯해 중국산 저가 철강재 공세·산업용 전기요금 인상·관세 문제 등이 맞물리면서 지역 철강업계 경영난 악화를 부르고 있다. 제물포구 1차 철강 제조업의 지난해 매출액은...",
-    "date": "Tue, 22 Dec 2026 16:00:00 +0900",
-    "link": "https://www.incheonilbo.com/news/articleView.html?idxno=1339972",
-    "stocks": [
-      {
-        "name": "코스피",
-        "result": "하락",
-        "change_pct": -2.21,
-        "prev_close": 5290.34,
-        "curr_close": 5173.41
-      }
-    ]
-  },
-  {
-    "title": "국민의힘 충주시의원, '조희대 대법원장 탄핵' 규탄",
-    "description": "정용학 원내대표는 &quot;고물가와 경기침체로 시민들이 하루하루를 버티는 상황에서 의회 권력을 앞세운 정쟁으로 민생이 벼랑 끝으로 내몰리고 있다&quot;며, &quot;충주시민과 함께 헌법의 가치와 법치주의, 상식과 공정이 통하는...",
-    "date": "Tue, 22 Dec 2026 15:58:00 +0900",
-    "link": "https://www.ccreview.co.kr/news/articleView.html?idxno=365815",
-    "stocks": [
-      {
-        "name": "코스피",
-        "result": "하락",
-        "change_pct": -2.21,
-        "prev_close": 5290.34,
-        "curr_close": 5173.41
-      }
-    ]
-  },
-  {
-    "title": "한국교회가 전한 ‘성탄의 빛’… 다시 숨쉬고 세상과 마주한 이웃들",
-    "description": "그러나 2023년 건설 경기 침체로 일감이 줄어든 데 이어 지난해부터는 호흡곤란으로 일터에 나가지 못하면서 소득마저 끊겼다. 건설 현장에서 일하던 둘째 동생 역시 형을 간병하기 위해 생업을 중단했다. 지난 11월 말...",
-    "date": "Tue, 22 Dec 2026 15:47:00 +0900",
-    "link": "https://www.kmib.co.kr/article/20261222501167",
-    "stocks": [
-      {
-        "name": "코스피",
-        "result": "하락",
-        "change_pct": -2.21,
-        "prev_close": 5290.34,
-        "curr_close": 5173.41
-      }
-    ]
-  },
-  {
-    "title": "&quot;제주 경제 너무 힘들어…제2공항 말곤 대책도 없다&quot;",
-    "description": "침체된 제주 지역 경기 회복을 위해서는 특단의 대책이 필요한데, 현재로선 제2공항 말고는 대안이 없다는 취지다. 현 제주국제공항과 인접해 당초 반대가 거센 제주시 노형동과 애월읍 주민 사이에서도 경제 회복을 위해...",
-    "date": "Tue, 22 Dec 2026 15:46:00 +0900",
-    "link": "https://www.jejusori.net/news/articleView.html?idxno=509553",
-    "stocks": [
-      {
-        "name": "코스피",
-        "result": "하락",
-        "change_pct": -2.21,
-        "prev_close": 5290.34,
-        "curr_close": 5173.41
-      }
-    ]
-  },
-  {
-    "title": "[양주 24시] 양주시, 덕정·옥정 민간개발 활성화 나선다…공공기여 부...",
-    "description": "거점지역 마스터플랜 세부운영기준 개정·공고…민간 참여 유도 건설경기 침체·공사비 상승 반영…투자촉진·주택공급 확대 기대 경기 양주시가 덕정·옥정 거점지역의 민간개발사업에 활력을 불어넣기 위해 관련...",
-    "date": "Tue, 22 Dec 2026 15:45:00 +0900",
-    "link": "https://www.sisajournal.com/news/articleView.html?idxno=398382",
-    "stocks": [
-      {
-        "name": "코스피",
-        "result": "하락",
-        "change_pct": -2.21,
-        "prev_close": 5290.34,
-        "curr_close": 5173.41
-      }
-    ]
-  },
-  {
-    "title": "경북도회, 김장호 구미시장과 지역 전문건설산업 활성화 방안 논의",
-    "description": "이정희 부회장은 &quot;평소 지역 건설산업 활성화와 전문건설업체의 수주 기회 확대를 위해 각별한 관심과 노력을 기울여 주신 데 대해 감사드린다&quot;며 &quot;건설경기 침체 장기화로 지역 전문건설업체들이 어려움을 겪고 있는 만큼...",
-    "date": "Tue, 22 Dec 2026 15:44:00 +0900",
-    "link": "https://www.koscaj.com/news/articleView.html?idxno=328161",
-    "stocks": [
-      {
-        "name": "코스피",
-        "result": "하락",
-        "change_pct": -2.21,
-        "prev_close": 5290.34,
-        "curr_close": 5173.41
-      }
-    ]
-  },
-  {
-    "title": "전력기기 호황에 가려진 효성重 건설 부문…매출 증가분 절반 책임졌다",
-    "description": "한때 중공업부문의 부진을 메우며 회사 실적을 떠받쳤던 건설부문이 부동산 경기 침체와 공사원가 상승에 따른 수익성 악화를 딛고 올해 3분기까지 매출 증가분의 절반 이상을 책임졌다. 22일 효성중공업의...",
-    "date": "Tue, 22 Dec 2026 15:38:00 +0900",
-    "link": "https://www.smarttoday.co.kr/ko-kr/articles/114842",
-    "stocks": [
-      {
-        "name": "코스피",
-        "result": "하락",
-        "change_pct": -2.21,
-        "prev_close": 5290.34,
-        "curr_close": 5173.41
-      }
-    ]
-  },
-  {
-    "title": "도시정비사업 수주 풍년 맞은 건설사···내년은 수익성 싸움",
-    "description": "이은형 대한건설정책연구원 연구위원은 &quot;국내 주택경기 침체 속에서 최근 사업 다각화에 더해 데이터센터 건설 수요가 증가하는 것이 현 시장의 가장 큰 특징&quot;이라며 &quot;정비사업은 조합원 자산인 토지가 담보로 잡혀...",
-    "date": "Tue, 22 Dec 2026 15:37:00 +0900",
-    "link": "https://www.seoulfn.com/news/articleView.html?idxno=646475",
-    "stocks": [
-      {
-        "name": "코스피",
-        "result": "하락",
-        "change_pct": -2.21,
-        "prev_close": 5290.34,
-        "curr_close": 5173.41
-      }
-    ]
-  },
-  {
-    "title": "[2027 ETF 전략] ⑦ 세가지 사례로 확인된 SCHD 방어력의 조건",
-    "description": "신용경색이나 예고 없는 경기 침체로 인해 뉴욕증시가 2020년과 흡사한 패닉에 빠질 경우 배당주도 예외가 되기 어렵다는 의견도 나온다. 아울러 2027년 AI 빅테크가 상승 탄력을 회복하면서 뉴욕증시가 기술주...",
-    "date": "Tue, 22 Dec 2026 15:37:00 +0900",
-    "link": "https://www.newspim.com/news/view/20261222000954",
-    "stocks": [
-      {
-        "name": "코스피",
-        "result": "하락",
-        "change_pct": -2.21,
-        "prev_close": 5290.34,
-        "curr_close": 5173.41
-      }
-    ]
-  },
-  {
-    "title": "명품 제국 흔드는 차이나쇼크",
-    "description": "업계에서는 명품 불황의 본질이 단순한 경기 침체를 넘어 소비 기준의 변화에 있다고 보고 있다. 로고와 가격 인상에 기대던 성장 공식이 힘을 잃으면서, 품질과 경험으로 가격을 설득하는 능력이 승부를 가를...",
-    "date": "Tue, 22 Dec 2026 15:36:00 +0900",
-    "link": "http://www.smedaily.co.kr/news/articleView.html?idxno=367908",
-    "stocks": [
-      {
-        "name": "코스피",
-        "result": "하락",
-        "change_pct": -2.21,
-        "prev_close": 5290.34,
-        "curr_close": 5173.41
-      }
-    ]
-  },
-  {
-    "title": "현대제철 대표 이보룡의 딜레마 : 철근 부진에 자동차강판 중요해지는데...",
-    "description": "현대제철이 건설경기 침체 장기화에 따른 철근사업의 수익성 악화로 어려움을 겪고 있다. 이 때문에 철근 판매가격을 잇따라 인상하고 생산설비 가동을 중단하는 등 수익성 회복에 총력을 기울이고 있지만 시장가격은...",
-    "date": "Tue, 22 Dec 2026 15:30:00 +0900",
-    "link": "https://www.huffingtonpost.kr/article/263153",
-    "stocks": [
-      {
-        "name": "현대제철",
         "result": "상승",
-        "change_pct": 3.32,
-        "prev_close": 30100.0,
-        "curr_close": 31100.0
+        "change_pct": 1.06,
+        "prev_close": 178900.0,
+        "curr_close": 180800.0
       }
     ]
   },
   {
-    "title": "양주시, 덕정·옥정 민간개발 문턱 낮춘다…공공기여 기준 완화",
-    "description": "이번 개정은 건설경기 침체와 공사비 상승 등으로 민간개발사업 추진이 어려워진 상황을 고려해 공공기여 기준을 합리적으로 조정하고 민간투자를 촉진하기 위해 추진됐다. 주요 내용은 용도지역 변경 등에 따른 공공기여...",
-    "date": "Tue, 22 Dec 2026 15:26:00 +0900",
-    "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=410345",
+    "title": "코스피, 外人 14거래일째 '팔자'…5200선은 하루 만에 회복",
+    "description": "코스피가 5200선이 무너진 지 하루 만에 회복세로 마감했다. 외국인은 홀로 14거래일 연속 순매도세를 이어갔다. 23일 코스피 지수는 전 거래일보다 50.03포인트(0.97%) 오른 5223.44에 장을 마감했다. 이날...",
+    "date": "Wed, 23 Dec 2026 15:54:00 +0900",
+    "link": "https://www.jasm.co.kr/news/view/329006/?sc=Naver",
     "stocks": [
       {
         "name": "코스피",
         "result": "하락",
-        "change_pct": -2.21,
+        "change_pct": -1.26,
         "prev_close": 5290.34,
-        "curr_close": 5173.41
+        "curr_close": 5223.44
       }
     ]
   },
   {
-    "title": "[고금리 건전성 적신호] 지방은행 부실채권 매각 진땀… 매입사 이자늘...",
-    "description": "고금리와 지방 부동산 경기침체로 지방은행이 내놓은 부실채권 매입사들의 여력이 줄고 있다. 부실채권 전문 투자사들은 매입 자금 대출이자가 늘고, 부동산 부진으로 담보 처분이 지연되면서 투자금 회수 기간도...",
-    "date": "Tue, 22 Dec 2026 15:24:00 +0900",
-    "link": "https://www.g-enews.com/view.php?ud=202612221441438548e30fcb1ba8_1",
+    "title": "[업앤다운]게임주 상승…시프트업↑·썸에이지↓",
+    "description": "코스피 상승·코스닥 하락…게임엔터테인먼트 업종 2.40%↑ 게임 대장주 6개 종목 모두 상승…시프트업 5%대 강세·썸에이지 7%대 급락 12월 23일 정규장 마감 기준 코스피(+0.97%)와 코스닥(-0.50%)이 엇갈린 가운데...",
+    "date": "Wed, 23 Dec 2026 15:54:00 +0900",
+    "link": "https://www.nspna.com/news/?mode=view&newsid=842115",
     "stocks": [
       {
         "name": "코스피",
         "result": "하락",
-        "change_pct": -2.21,
+        "change_pct": -1.26,
         "prev_close": 5290.34,
-        "curr_close": 5173.41
+        "curr_close": 5223.44
       }
     ]
   },
   {
-    "title": "SK증권 &quot;코스피 PER 3.5배 '역사적 저점'… 1월 실적시즌 분기점&quot;",
-    "description": "반도체를 뺀 코스피의 선행 PER 역시 한때 2022년 경기 침체 우려 당시보다 낮은 수준까지 내려갔다. 주가순자산비율(PBR)은 1.27배로 과거보다 높아 보인다. 하지만 올해 자기자본이익률(ROE) 전망치가 28.3%로 과거 한 번도...",
-    "date": "Tue, 22 Dec 2026 15:24:00 +0900",
-    "link": "https://www.asiatime.co.kr/article/20261222500422",
+    "title": "반도체 주춤하자 원전·희토류로...코스피 5200선 회복 [마감시황]",
+    "description": "매일일보 = 정수연 기자   |  코스피가 기관의 대규모 매수와 원전·건설·희토류주 강세에 힘입어 하루 만에... 23일 한국거래소에 따르면 코스피는 전 거래일보다 50.03p(0.97%) 오른 5223.44에 거래를 마쳤다. 지수는 27.23p(0....",
+    "date": "Wed, 23 Dec 2026 15:52:00 +0900",
+    "link": "https://www.m-i.kr/news/articleView.html?idxno=2034777",
     "stocks": [
       {
         "name": "코스피",
         "result": "하락",
-        "change_pct": -2.21,
+        "change_pct": -1.26,
         "prev_close": 5290.34,
-        "curr_close": 5173.41
+        "curr_close": 5223.44
       }
     ]
   },
   {
-    "title": "이마트 5000억 수혈에 빚 줄인 신세계건설…계열 수주 78%에도 미분양 '...",
-    "description": "신세계건설의 올해 9월 말 PF보증액 3550억원 가운데 2000억원은 분양경기 침체와 금융비용 상승으로 장기간 착공하지 못한 옛 포항역 개발사업과 관련한 보증이다. 옛 포항역 복합시설 개발사업 조감도. 사진제공...",
-    "date": "Tue, 22 Dec 2026 15:20:00 +0900",
-    "link": "http://www.opinionnews.co.kr/news/articleView.html?idxno=148725",
+    "title": "코스피, 기관 매수세에 1% 상승 마감…미래기금 투자 개시",
+    "description": "코스피가 23일 미래대응기금 여유자금 운용 개시에 힘입은 기관 매수세가 유입되며 1% 반등했다. 이날 유가증권시장에서 코스피는 전장보다 50.03포인트(0.97%) 오른 5,223.44에 장을 마쳤다. 지수는 전장 대비 27....",
+    "date": "Wed, 23 Dec 2026 15:52:00 +0900",
+    "link": "http://www.seouleconews.com/news/articleView.html?idxno=95856",
     "stocks": [
       {
         "name": "코스피",
         "result": "하락",
-        "change_pct": -2.21,
+        "change_pct": -1.26,
         "prev_close": 5290.34,
-        "curr_close": 5173.41
+        "curr_close": 5223.44
       }
     ]
   },
   {
-    "title": "정부, 내년 민생에 50조 원 투입…700만 명 수혜 전망",
-    "description": "이번 대책은 경제성장과 기업실적 개선에도 고용과 임금, 가계소득 회복이 더디게 나타나는 상황에 대응하기 위해 마련됐다. 정부 자료에 따르면 올해 1~11월 취업자 증가 폭은 11만 7000명으로 지난해 19만 3000명보다...",
-    "date": "Tue, 22 Dec 2026 16:18:00 +0900",
-    "link": "https://www.newstnt.com/news/articleView.html?idxno=735402",
+    "title": "코스피, 상승 마감",
+    "description": "코스피가 미래대응기금 여유자금 운용 개시에 힘입은 기관 매수세가 유입되며 1% 반등한 23일 서울 중구 하나은행 딜링룸에서 직원들이 업무를 보고 있다. 이날 유가증권시장에서 코스피는 전장보다 50....",
+    "date": "Wed, 23 Dec 2026 15:51:00 +0900",
+    "link": "https://www.yna.co.kr/view/PYH20261223184300013?input=1196m",
     "stocks": [
       {
         "name": "코스피",
         "result": "하락",
-        "change_pct": -2.21,
+        "change_pct": -1.26,
         "prev_close": 5290.34,
-        "curr_close": 5173.41
+        "curr_close": 5223.44
       }
     ]
   },
   {
-    "title": "매장 안으로, 플랫폼 밖으로…컬리·오아시스의 접점 전략",
-    "description": "온오프라인을 아우르는 고객 접점 확보는 두 회사의 실적과 기업공개(IPO) 추진 과정에서도 중요한 변수로 작용할 전망이다. 컬리는 지난 2023년 상장 추진을 잠정 중단한 이후 실적 개선에 집중해 왔다. 올해 들어 IPO...",
-    "date": "Tue, 22 Dec 2026 16:16:00 +0900",
-    "link": "http://www.iminju.net/news/articleView.html?idxno=174525",
+    "title": "5220선 회복한 코스피",
+    "description": "23일 오후 서울 중구 하나은행 딜링룸 현황판에 코스피 등 종가가 표시돼 있다. 이날 코스피는 기관의 순매수에 힘입어 전 거래일 대비 50.03포인트(0.97%)상승한 5,223.44에, 코스닥은 3.74포인트(0.50%) 하락한...",
+    "date": "Wed, 23 Dec 2026 15:51:00 +0900",
+    "link": "https://www.news1.kr/photos/8278673",
     "stocks": [
       {
         "name": "코스피",
         "result": "하락",
-        "change_pct": -2.21,
+        "change_pct": -1.26,
         "prev_close": 5290.34,
-        "curr_close": 5173.41
+        "curr_close": 5223.44
       }
     ]
   },
   {
-    "title": "[2027 경제정책방향] K콘텐츠 투자, '메가 IP·해외자본'으로 판 키운다",
-    "description": "인공지능(AI) 창작 인프라 구축과 게임·앱 기업의 수출실적 증명 절차 개선도 추진한다. ◇글로벌 펀드 확대…메가 IP 투자 강화 정부는 22일 발표한 '2027년 경제정책방향'에서 내년 글로벌 리그 펀드와 K컬처 밸류업...",
-    "date": "Tue, 22 Dec 2026 16:10:00 +0900",
-    "link": "https://www.ziksir.com/news/articleView.html?idxno=158052",
+    "title": "코스피, 기관 매수세에 5200선 회복… 코스닥은 0.50%↓",
+    "description": "코스피가 기관 매수세에 힘입어 1% 가까이 반등하며 5200선을 회복했다. 미래대응기금의 여유자금 운용 개시가 투자심리에 영향을 미친 것으로 풀이된다. 한국거래소에 따르면 23일 코스피는 전 거래일보다...",
+    "date": "Wed, 23 Dec 2026 15:51:00 +0900",
+    "link": "https://www.daejonilbo.com/news/articleView.html?idxno=2322824",
     "stocks": [
       {
         "name": "코스피",
         "result": "하락",
-        "change_pct": -2.21,
+        "change_pct": -1.26,
         "prev_close": 5290.34,
-        "curr_close": 5173.41
+        "curr_close": 5223.44
       }
     ]
   },
   {
-    "title": "비트코인 이틀째 하락에도 매집 신호…우리기술투자 반전할까",
-    "description": "두 회사는 국내 가상자산 거래소 업비트를 운영하는 두나무 지분을 보유하고 있어 비트코인 가격과 거래소 실적, 기업가치 변화에 영향을 받는다. 우리기술투자는 벤처캐피털 사업을 영위하면서 두나무 지분을 주요...",
-    "date": "Tue, 22 Dec 2026 16:06:00 +0900",
-    "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516797",
+    "title": "코스피, 기관 '사자'에 0.97% 상승 마감…5220선 회복",
+    "description": "53 마감 코스피가 기관의 9600억원에 육박하는 순매수세에 힘입어 5220선을 회복했다. 반면 코스닥은 외국인과 기관의 동반 매도세에 하락 마감했다. 23일 한국거래소에 따르면 코스피는 전 거래일 대비 0.97...",
+    "date": "Wed, 23 Dec 2026 15:50:00 +0900",
+    "link": "https://news.tf.co.kr/read/economy/2404935.htm",
     "stocks": [
       {
         "name": "코스피",
         "result": "하락",
-        "change_pct": -2.21,
+        "change_pct": -1.26,
         "prev_close": 5290.34,
-        "curr_close": 5173.41
+        "curr_close": 5223.44
       }
     ]
   },
   {
-    "title": "특정업체 밀어주기 AI로 잡는다…조달청, 공공조달 경쟁질서 강화",
-    "description": "최근 1년 이내 납품검사 실적이 있는 기업은 재계약 때 시험성적서 제출을 면제해 서류 준비와 비용 부담을 덜어준다. 특정 업체에 유리한 입찰 규격 설정을 방지하기 위한 제도적 장치도 강화한다. 사전 공개한 규격에...",
-    "date": "Tue, 22 Dec 2026 16:03:00 +0900",
-    "link": "https://www.dailian.co.kr/news/view/1730521/?sc=Naver",
+    "title": "‘주가 누르기’ 방지 박차…저PBR 기업, 주가 올리고 배당 늘릴까",
+    "description": "코스피 저PBR 기업 비중, 코스닥보다 20.2%p 높아 시장별로 살펴보면 코스닥보다 코스피에서 저PBR 기업의 비중이 두드러졌다. 유가증권시장에서는 분석 대상 기업 797곳 중 530곳(66.5%)의 PBR이 0.8배를 밑돌았다. 이는...",
+    "date": "Wed, 23 Dec 2026 15:50:00 +0900",
+    "link": "https://www.mk.co.kr/article/12241296",
     "stocks": [
       {
         "name": "코스피",
         "result": "하락",
-        "change_pct": -2.21,
+        "change_pct": -1.26,
         "prev_close": 5290.34,
-        "curr_close": 5173.41
+        "curr_close": 5223.44
       }
     ]
   },
   {
-    "title": "[2026 중기·벤처 결산②] 코스닥 생존게임…성장보다 어려운 상장 유지",
-    "description": "퇴출 기준이 강화되면서 기업의 실적이나 사업 경쟁력보다 주가와 시가총액을 지키는 일이 상장사들의 새로운 생존 과제로 떠올랐다. ▲ 흑자 내도 안심 못 해…상장 문턱에 선 중소형주 상장폐지 기준 강화의...",
-    "date": "Tue, 22 Dec 2026 16:02:00 +0900",
-    "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=897189",
+    "title": "5200선 회복한 코스피",
+    "description": "23일 오후 서울 중구 하나은행 딜링룸 현황판에 코스피 등 종가가 표시돼 있다. 이날 코스피는 기관의 순매수에 힘입어 전 거래일 대비 50.03포인트(0.97%)상승한 5,223.44에, 코스닥은 3.74포인트(0.50%) 하락한...",
+    "date": "Wed, 23 Dec 2026 15:50:00 +0900",
+    "link": "https://www.news1.kr/photos/8278668",
     "stocks": [
       {
         "name": "코스피",
         "result": "하락",
-        "change_pct": -2.21,
+        "change_pct": -1.26,
         "prev_close": 5290.34,
-        "curr_close": 5173.41
+        "curr_close": 5223.44
       }
     ]
   },
   {
-    "title": "[거래소 기관] 삼성전자·현대차·기아 집중 매수…삼성SDI는 매도 봇물",
-    "description": "SK는 반도체와 에너지, 통신 등 다양한 사업 포트폴리오를 보유한 지주회사로, 주요 계열사의 실적 개선과 기업가치 재평가 가능성이 관심을 받고 있다. 방산주에도 기관 매수세가 유입됐다. LIG디펜스앤에어로스페이스와...",
-    "date": "Tue, 22 Dec 2026 16:02:00 +0900",
-    "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516793",
+    "title": "기관 매수에 코스피 5220선 회복…하루 만에 반등",
+    "description": "코스피가 23일 미래대응기금 여유자금 운용 개시에 힘입은 기관 매수세가 유입되며 1% 반등했다. 이날 유가증권시장에서 코스피는 전장보다 50.03포인트(0.97%) 오른 5223.44에 장을 마쳤다. 지수는 전장 대비 27....",
+    "date": "Wed, 23 Dec 2026 15:49:00 +0900",
+    "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000097060",
     "stocks": [
       {
-        "name": "삼성전자",
+        "name": "코스피",
         "result": "하락",
-        "change_pct": -3.61,
-        "prev_close": 185600.0,
-        "curr_close": 178900.0
-      },
+        "change_pct": -1.26,
+        "prev_close": 5290.34,
+        "curr_close": 5223.44
+      }
+    ]
+  },
+  {
+    "title": "中, 美 반도체 통제에 희토류 보복?…LS에코에너지 30%↑ [특징주]",
+    "description": "23일 한국거래소에 따르면, 이날 코스피시장에서 LS에코에너지는 전장 대비 29.80% 오른 5만1400원에 장을 마쳤다. LS에코에너지는 지난 2024년 베트남 흥틴 미네랄과 희토류 산화물 구매 계약 체결하는 등 희토류 사업을...",
+    "date": "Wed, 23 Dec 2026 15:48:00 +0900",
+    "link": "https://www.dailian.co.kr/news/view/1731191/?sc=Naver",
+    "stocks": [
       {
-        "name": "현대차",
+        "name": "코스피",
+        "result": "하락",
+        "change_pct": -1.26,
+        "prev_close": 5290.34,
+        "curr_close": 5223.44
+      }
+    ]
+  },
+  {
+    "title": "코스피 상승 마감",
+    "description": "23일 오후 서울 중구 하나은행 딜링룸에서 딜러들이 업무를 하고 있다. 코스피는 전일보다 50.03포인트(0.97%) 오른 5223.44에 마감했다. 2026.12.23.",
+    "date": "Wed, 23 Dec 2026 15:48:00 +0900",
+    "link": "https://www.newsis.com/view/NISI20261223_0021578723",
+    "stocks": [
+      {
+        "name": "코스피",
+        "result": "하락",
+        "change_pct": -1.26,
+        "prev_close": 5290.34,
+        "curr_close": 5223.44
+      }
+    ]
+  },
+  {
+    "title": "[위클리오늘] 강원도, 소상공인 경영안정자금 2500억 원",
+    "description": "고금리로 어려움을 겪고 있는 소상공인의 경영 위기 극복과 안정적인 생업 기반 마련을 위해 내년도... 소상공인 경영안정자금은 경기침체와 고금리로 경영난을 겪고 있는 도내 소상공인의 금융부담 완화를 위해...",
+    "date": "Wed, 23 Dec 2026 15:54:00 +0900",
+    "link": "http://www.weeklytoday.com/news/articleView.html?idxno=806725",
+    "stocks": [
+      {
+        "name": "코스피",
+        "result": "하락",
+        "change_pct": -1.26,
+        "prev_close": 5290.34,
+        "curr_close": 5223.44
+      }
+    ]
+  },
+  {
+    "title": "[금융 이모저모] 신한은행, 방위산업 수출기업에 2040억원 금융지원",
+    "description": "지원 대상 기업에는 3년간 보증료 전액 지원과 우대금리 혜택을 제공한다. ◇ 우리자산신탁, 부산 해운대 5800세대 규모 통합재건축 추진 우리금융그룹 계열사 우리자산신탁은 부산 해운대2구역 통합재건축 정비사업의...",
+    "date": "Wed, 23 Dec 2026 15:52:00 +0900",
+    "link": "https://www.goodkyung.com/news/articleView.html?idxno=294788",
+    "stocks": [
+      {
+        "name": "코스피",
+        "result": "하락",
+        "change_pct": -1.26,
+        "prev_close": 5290.34,
+        "curr_close": 5223.44
+      }
+    ]
+  },
+  {
+    "title": "[2026 아주경제 금융증권대상] 교보SBI저축은행, 최고 연 8% 적금으로 무...",
+    "description": "만 19세 이상 무주택자를 대상으로 기본 연 4%에 세대주, 만 39세 이하 청년층, 소득취약계층, 전세사기 피해자 등에 대한 우대금리를 더해 최고 연 8%의 금리를 제공한다. 특히 금융권 최초로 전세사기 피해자를...",
+    "date": "Wed, 23 Dec 2026 15:52:00 +0900",
+    "link": "https://www.ajunews.com/view/20261223092800429",
+    "stocks": [
+      {
+        "name": "코스피",
+        "result": "하락",
+        "change_pct": -1.26,
+        "prev_close": 5290.34,
+        "curr_close": 5223.44
+      }
+    ]
+  },
+  {
+    "title": "복합 경영난에 내몰린 소상공인… 중기부, 현장서 제도 개선 모색",
+    "description": "금융지원과 관련해서는 정책자금 금리 인상을 최대한 억제하는 동시에 자금 공급 규모를 확대한다는 계획이다. 중·저신용 소상공인을 대상으로 하는 신용취약자금 규모를 올해 약 7000억원에서 내년 1조원으로 확대하고...",
+    "date": "Wed, 23 Dec 2026 15:52:00 +0900",
+    "link": "https://www.m-i.kr/news/articleView.html?idxno=2034776",
+    "stocks": [
+      {
+        "name": "코스피",
+        "result": "하락",
+        "change_pct": -1.26,
+        "prev_close": 5290.34,
+        "curr_close": 5223.44
+      }
+    ]
+  },
+  {
+    "title": "[금융 Pick] KB국민은행, '청년 새희망홀씨Ⅱ' 출시…신한은행, 방산 수...",
+    "description": "금융교육 이수 등 우대조건을 충족하면 최대 연 1.0%p 우대금리를 받는다. 연체 없이 상환하면 6개월마다 0.2%p씩 최대 2.0%p까지 금리를 추가로 낮춘다. 기존 'KB 새희망홀씨Ⅱ'를 이용 중인 청년도 일정 요건을...",
+    "date": "Wed, 23 Dec 2026 15:52:00 +0900",
+    "link": "https://www.lcnews.co.kr/news/articleView.html?idxno=213585",
+    "stocks": [
+      {
+        "name": "코스피",
+        "result": "하락",
+        "change_pct": -1.26,
+        "prev_close": 5290.34,
+        "curr_close": 5223.44
+      }
+    ]
+  },
+  {
+    "title": "LIG D&amp;A, 영업익 늘어도 커진 차입 부담…5000억 자본확충 시동",
+    "description": "LIG디펜스앤에어로스페이스(LIG D&amp;A)가 연 5.36%의 금리로 5000억원 규모의 신종자본증권을 발행해... 발행 5년 후 조기상환 가능…금리 재산정 신종자본증권의 만기는 30년이다. 회사는 동일한 조건으로 30년씩 연장할...",
+    "date": "Wed, 23 Dec 2026 15:52:00 +0900",
+    "link": "https://www.bloter.net/news/articleView.html?idxno=682232",
+    "stocks": [
+      {
+        "name": "코스피",
+        "result": "하락",
+        "change_pct": -1.26,
+        "prev_close": 5290.34,
+        "curr_close": 5223.44
+      }
+    ]
+  },
+  {
+    "title": "[도쿄증시-마감] 美 반도체 규제 여파에 하락…닛케이 61,000선 하회",
+    "description": "일본 국채금리는 중장기물을 중심으로 상승했다. 연합인포맥스 해외금리 현재가(6531)에 따르면 일본 10년물 금리는 전장보다 0.48bp 상승한 2.7250%에 거래됐다. 30년물 금리는 1.14bp 오른 3.9754%를 나타냈다. 한편 일본...",
+    "date": "Wed, 23 Dec 2026 15:52:00 +0900",
+    "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451073",
+    "stocks": [
+      {
+        "name": "코스피",
+        "result": "하락",
+        "change_pct": -1.26,
+        "prev_close": 5290.34,
+        "curr_close": 5223.44
+      }
+    ]
+  },
+  {
+    "title": "소상공인 지원책 내놨지만…소공연 &quot;임대료·수수료 대책 빠져&quot;",
+    "description": "가산금리 한시 인하(1.6%p→0.6%p, 1.0%p 인하), 긴급경영안정자금 가산금리 폐지(0.5%p 한시 인하), 연체채권 정리 및 새출발기금 확대, AI 기반 미래성장성 평가 ‘소상공인 특화 신용평가 모형’ 도입 등은 소상공인연합회를...",
+    "date": "Wed, 23 Dec 2026 15:51:00 +0900",
+    "link": "https://www.edaily.co.kr/News/Read?newsId=04375526645681472&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+    "stocks": [
+      {
+        "name": "코스피",
+        "result": "하락",
+        "change_pct": -1.26,
+        "prev_close": 5290.34,
+        "curr_close": 5223.44
+      }
+    ]
+  },
+  {
+    "title": "[2027 ETF 전략] ⑧ AI 빅테크 피로감, IB들 탈(脫) 미국 전략은",
+    "description": "뱅크오브아메리카(BofA)와 골드만 삭스는 일본은행(BOJ)의 점진적 금리 인상으로 엔화가 달러당 147... 뱅크오브아메리카(BofA)는 미 연준(Fed)의 금리 인상 사이클 종료 이후 달러 약세가 전개되면...",
+    "date": "Wed, 23 Dec 2026 15:51:00 +0900",
+    "link": "https://www.newspim.com/news/view/20261223001080",
+    "stocks": [
+      {
+        "name": "코스피",
+        "result": "하락",
+        "change_pct": -1.26,
+        "prev_close": 5290.34,
+        "curr_close": 5223.44
+      }
+    ]
+  },
+  {
+    "title": "AI가 대출상품 찾는다…토스 &quot;금융 플랫폼 수익 정체 우려&quot;",
+    "description": "자산 및 대출 현황을 입력해주면 관심 지역의 대출 규제 현황부터 은행별 금리까지 한 번에 인공지능(AI)이... 대출 후에도 이용자 금융 상태와 상품별 금리 변화를 살펴 더 유리한 대출상품으로 갈아타도록 먼저...",
+    "date": "Wed, 23 Dec 2026 15:50:00 +0900",
+    "link": "https://www.hankyung.com/article/202612237590i",
+    "stocks": [
+      {
+        "name": "코스피",
+        "result": "하락",
+        "change_pct": -1.26,
+        "prev_close": 5290.34,
+        "curr_close": 5223.44
+      }
+    ]
+  },
+  {
+    "title": "신한은행·무보·LIG D&amp;A, 방산 협력사 지원 '맞손'...2040억 특별보증",
+    "description": "지원 대상 기업에는 3년간 보증료 전액 지원과 우대금리 혜택이 제공된다. 신한은행은 이를 통해 협력기업의 금융비용을 낮추고 생산설비 투자와 운영자금 조달을 뒷받침할 계획이다. 신한은행 관계자는 “조선...",
+    "date": "Wed, 23 Dec 2026 15:50:00 +0900",
+    "link": "https://www.g-enews.com/view.php?ud=202612231520109201bb91c46fcd_1",
+    "stocks": [
+      {
+        "name": "코스피",
+        "result": "하락",
+        "change_pct": -1.26,
+        "prev_close": 5290.34,
+        "curr_close": 5223.44
+      }
+    ]
+  },
+  {
+    "title": "닭고기값 급락...공급 과잉 장기화 우려",
+    "description": "양계협회 관계자는 &quot;기준금리 인상과 소비자심리지수 하락으로 치킨 소비가 줄고 있고, 계열사와 육계 및 종계농가의 경영 악화가 우려되고 있다&quot;고 말했다. 앞서 대한양계협회 청년정책위원회는 12월 18일 수급동향...",
+    "date": "Wed, 23 Dec 2026 15:50:00 +0900",
+    "link": "https://www.agrinet.co.kr/news/articleView.html?idxno=409945",
+    "stocks": [
+      {
+        "name": "코스피",
+        "result": "하락",
+        "change_pct": -1.26,
+        "prev_close": 5290.34,
+        "curr_close": 5223.44
+      }
+    ]
+  },
+  {
+    "title": "[금융권 이모저모]한화자산운용 'PLUS 머니마켓액티브' ETF, 순자산 1조원...",
+    "description": "약정 기간 없이 하루만 맡겨도 그날의 금리만큼 이자 수익이 쌓이는 구조로, 다음 투자처를 기다리는... 같은 기간 비교지수인 'KAP 시가평가 MMF 지수'는 상장 이후 8.6%, '양도성예금증서(CD) 91일물 금리 누적수익률'은 8....",
+    "date": "Wed, 23 Dec 2026 15:48:00 +0900",
+    "link": "https://www.businessplus.kr/news/articleView.html?idxno=121983",
+    "stocks": [
+      {
+        "name": "코스피",
+        "result": "하락",
+        "change_pct": -1.26,
+        "prev_close": 5290.34,
+        "curr_close": 5223.44
+      }
+    ]
+  },
+  {
+    "title": "소공연 &quot;경제정책방향 환영…임대료·인건비 대책은 아쉬워&quot;",
+    "description": "무엇보다 △소상공인 신용취약자금 가산금리 한시 인하(1.6%p→0.6%p, 1.0%p 인하) △긴급경영안정자금 가산금리 폐지(0.5%p 한시 인하) △연체채권 정리 및 새출발기금 확대 △인공지능(AI) 기반 미래성장성 평가 '소상공인...",
+    "date": "Wed, 23 Dec 2026 15:46:00 +0900",
+    "link": "https://www.news1.kr/industry/sb-founded/6396755",
+    "stocks": [
+      {
+        "name": "코스피",
+        "result": "하락",
+        "change_pct": -1.26,
+        "prev_close": 5290.34,
+        "curr_close": 5223.44
+      }
+    ]
+  },
+  {
+    "title": "고금리로 일본 뚫은 SBJ은행…금리 오르자 달라진 셈법",
+    "description": "/제공=뉴스1고금리 정기예금을 앞세워 일본 금융시장에 안착한 신한은행의 현지법인 SBJ은행이 기준금리 인상기에 맞춰 영업 전략을 재편하고 있다. 일본의 초저금리 시대가 막을 내리면서 조달비용을 줄이고...",
+    "date": "Wed, 23 Dec 2026 15:46:00 +0900",
+    "link": "https://news.mtn.co.kr/article/2026122315411842955",
+    "stocks": [
+      {
+        "name": "코스피",
+        "result": "하락",
+        "change_pct": -1.26,
+        "prev_close": 5290.34,
+        "curr_close": 5223.44
+      }
+    ]
+  },
+  {
+    "title": "KB국민은행, 청년 전용 서민금융 'KB 청년 새희망홀씨Ⅱ' 출시...11월 '청...",
+    "description": "금융교육 이수 등 우대조건을 충족하면 최대 연 1.0%p의 우대금리를 받는다. 연체 없이 성실하게 갚으면 6개월마다 0.2%p씩 최대 2.0%p까지 금리를 추가로 낮춰준다. 기존 ‘KB 새희망홀씨Ⅱ’를 이용 중인 청년도 일정...",
+    "date": "Wed, 23 Dec 2026 15:46:00 +0900",
+    "link": "https://www.thebigdata.co.kr/view.php?ud=202612231339593794d0a8833aad_23",
+    "stocks": [
+      {
+        "name": "코스피",
+        "result": "하락",
+        "change_pct": -1.26,
+        "prev_close": 5290.34,
+        "curr_close": 5223.44
+      }
+    ]
+  },
+  {
+    "title": "KB국민은행, ‘KB 청년 새희망홀씨Ⅱ’",
+    "description": "0%포인트(p)의 우대금리를 제공한다. 연체 없이 대출금을 성실하게 상환하는 고객에게는 6개월마다 0.2%p씩 최대 2.0%p까지 금리를 추가로 인하해 올바른 금융습관 형성과 건전한 신용관리를 돕는다. 또한 기존 ‘KB...",
+    "date": "Wed, 23 Dec 2026 15:46:00 +0900",
+    "link": "https://www.metroseoul.co.kr/article/20261223500808",
+    "stocks": [
+      {
+        "name": "코스피",
+        "result": "하락",
+        "change_pct": -1.26,
+        "prev_close": 5290.34,
+        "curr_close": 5223.44
+      }
+    ]
+  },
+  {
+    "title": "신한은행, 무보·LIG D&amp;A와 방위산업 수출공급망 금융지원",
+    "description": "지원 대상 기업에는 3년간 보증료 전액 지원과 우대금리 등 금융혜택을 제공한다. 방위산업은 대규모 수출계약을 안정적으로 이행하기 위한 생산 역량과 공급망 확보가 중요한 만큼, 이번 금융지원을 통해 협력기업의...",
+    "date": "Wed, 23 Dec 2026 15:46:00 +0900",
+    "link": "https://www.metroseoul.co.kr/article/20261223500796",
+    "stocks": [
+      {
+        "name": "코스피",
+        "result": "하락",
+        "change_pct": -1.26,
+        "prev_close": 5290.34,
+        "curr_close": 5223.44
+      }
+    ]
+  },
+  {
+    "title": "코스피, 5220선 마감",
+    "description": "이날 코스피는 기관의 순매수에 힘입어 전 거래일 대비 50.03포인트(0.97%)상승한 5,223.44에, 코스닥은 3.74포인트(0.50%) 하락한 740.53에 거래를 마쳤으며 서울외환시장에서 원달러환율은 전일대비 0.4원...",
+    "date": "Wed, 23 Dec 2026 15:53:00 +0900",
+    "link": "https://www.news1.kr/photos/8278677",
+    "stocks": [
+      {
+        "name": "코스피",
+        "result": "하락",
+        "change_pct": -1.26,
+        "prev_close": 5290.34,
+        "curr_close": 5223.44
+      }
+    ]
+  },
+  {
+    "title": "원·달러 환율 소폭 하락",
+    "description": "23일 오후 서울 중구 하나은행 딜링룸에서 딜러들이 업무를 하고 있다. 원·달러 환율은 0.4원 내린 1338.9원에 마감했다. 2026.12.23.",
+    "date": "Wed, 23 Dec 2026 15:48:00 +0900",
+    "link": "https://www.newsis.com/view/NISI20261223_0021578724",
+    "stocks": [
+      {
+        "name": "코스피",
+        "result": "하락",
+        "change_pct": -1.26,
+        "prev_close": 5290.34,
+        "curr_close": 5223.44
+      }
+    ]
+  },
+  {
+    "title": "내년 코스피 전망 이어… '증권사 맘대로'는 또 있다 [뉴스톡 웰스톡]",
+    "description": "양 주식시장은 희비가 갈렸다. 코스피 지수는 50.03p(0.97%) 오른 5223.44를 기록했고, 코스닥은 3.74p(0.50%) 내린 740.53으로 장을 마감했다. 서울외환시장에서 원/달러 환율은 0.4원 내린 1338.9원으로 장을 마감했다.",
+    "date": "Wed, 23 Dec 2026 15:44:00 +0900",
+    "link": "http://www.newswell.co.kr/news/articleView.html?idxno=24813",
+    "stocks": [
+      {
+        "name": "코스피",
+        "result": "하락",
+        "change_pct": -1.26,
+        "prev_close": 5290.34,
+        "curr_close": 5223.44
+      }
+    ]
+  },
+  {
+    "title": "기관 1조 쓸어담자 코스피 5220선 회복…외국인은 14일째 '팔자'",
+    "description": "낙폭이 컸던 반도체 업종에 대한 외국인 매도 규모가 감소할 경우 반발 매수세가 유입될 수 있다&quot;고 설명했다. 서울외환시장에서 원달러 환율은 오후 3시30분 전 거래일 주간종가 대비 0.4원 내린 1338.9원을 기록했다.",
+    "date": "Wed, 23 Dec 2026 15:44:00 +0900",
+    "link": "https://www.hankyung.com/article/2026122382436",
+    "stocks": [
+      {
+        "name": "코스피",
+        "result": "하락",
+        "change_pct": -1.26,
+        "prev_close": 5290.34,
+        "curr_close": 5223.44
+      }
+    ]
+  },
+  {
+    "title": "대형 수주 주춤한 K바이오…기존 고객서 돌파구",
+    "description": "세 차례 모두 최초 공시 당시 원·달러 환율인 1479.80원이 적용됐다. 삼성바이오로직스는 앞서 16일에도 아시아 소재 제약사와 체결한 의약품 위탁생산 계약금액을 1191억원에서 1986억원으로 795억원(66.7%) 늘렸다. 2023년...",
+    "date": "Wed, 23 Dec 2026 15:44:00 +0900",
+    "link": "http://www.4th.kr/news/articleView.html?idxno=2124770",
+    "stocks": [
+      {
+        "name": "삼성바이오로직스",
         "result": "상승",
-        "change_pct": 0.64,
-        "prev_close": 314000.0,
-        "curr_close": 316000.0
-      },
+        "change_pct": 2.49,
+        "prev_close": 1405000.0,
+        "curr_close": 1440000.0
+      }
+    ]
+  },
+  {
+    "title": "[마감 시황] 코스피, 상승 마감…코스닥은 하락",
+    "description": "원/달러 환율은 23일 기준 1337.6원으로 전 거래일보다 0.40원 올랐다. 코스피에서는 기관이 9596억원을 순매수했고 외국인이 30억원, 개인이 9839억원을 각각 순매도했다. 코스닥에서는 개인이 1293억원을...",
+    "date": "Wed, 23 Dec 2026 15:42:00 +0900",
+    "link": "http://www.fieldnews.kr/news/articleView.html?idxno=34170",
+    "stocks": [
       {
-        "name": "기아",
+        "name": "코스피",
+        "result": "하락",
+        "change_pct": -1.26,
+        "prev_close": 5290.34,
+        "curr_close": 5223.44
+      }
+    ]
+  },
+  {
+    "title": "코스피, 장중 5300선 찍고 0.97% 상승…5200선 회복",
+    "description": "오후 들어 낙폭을 일부 만회하며 740선을 지켰다. 이날 서울 외환시장에서 원·달러 환율은 주간 거래 종가(오후 3시 30분) 기준 전 거래일보다 0.4원 내린 1338.9원을 기록했다. [스트레이트뉴스 ]",
+    "date": "Wed, 23 Dec 2026 15:42:00 +0900",
+    "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=318432",
+    "stocks": [
+      {
+        "name": "코스피",
+        "result": "하락",
+        "change_pct": -1.26,
+        "prev_close": 5290.34,
+        "curr_close": 5223.44
+      }
+    ]
+  },
+  {
+    "title": "원·달러 환율, 0.4원 내린 1338.9원 마감",
+    "description": "원·달러 환율이 1330원대 후반에서 장을 마쳤다. 23일 서울 외환시장에 따르면 이날 원·달러 환율은 0.4원 내린 1338.9원으로 거래를 마무리했다. 주요 6개국 통화 대비 달러 가치를 나타내는 달러인덱스는 오후 3시28분...",
+    "date": "Wed, 23 Dec 2026 15:42:00 +0900",
+    "link": "https://www.newsis.com/view/NISX20261223_0003921524",
+    "stocks": [
+      {
+        "name": "코스피",
+        "result": "하락",
+        "change_pct": -1.26,
+        "prev_close": 5290.34,
+        "curr_close": 5223.44
+      }
+    ]
+  },
+  {
+    "title": "원/달러 환율, 0.4원 내린 1338.9원",
+    "description": "23일 서울외환시장 오후3시30분 주간거래 종",
+    "date": "Wed, 23 Dec 2026 15:40:00 +0900",
+    "link": "https://www.mt.co.kr/economy/2026/12/23/2026122315395252000",
+    "stocks": [
+      {
+        "name": "코스피",
+        "result": "하락",
+        "change_pct": -1.26,
+        "prev_close": 5290.34,
+        "curr_close": 5223.44
+      }
+    ]
+  },
+  {
+    "title": "[외환] 달러-원 환율 0.4원 내린 1,338.9원(15:30 기준가)",
+    "description": "달러-원 환율 0.4원 내린 1,338.9원(15:30 기준가)",
+    "date": "Wed, 23 Dec 2026 15:40:00 +0900",
+    "link": "https://biz.sbs.co.kr/article_hub/20000354675?division=NAVER",
+    "stocks": [
+      {
+        "name": "코스피",
+        "result": "하락",
+        "change_pct": -1.26,
+        "prev_close": 5290.34,
+        "curr_close": 5223.44
+      }
+    ]
+  },
+  {
+    "title": "원·달러 환율, 0.4원 내린 1338.9원",
+    "description": "23일 서울외환시장에서 원·달러 환율은 전거래일 주간 거래 종가(3시 30분 기준)보다 0.4원 내린 1338.9원을 기록했다.",
+    "date": "Wed, 23 Dec 2026 15:39:00 +0900",
+    "link": "http://www.joseilbo.com/news/news_read.php?uid=582493&class=18&grp=",
+    "stocks": [
+      {
+        "name": "코스피",
+        "result": "하락",
+        "change_pct": -1.26,
+        "prev_close": 5290.34,
+        "curr_close": 5223.44
+      }
+    ]
+  },
+  {
+    "title": "중흥건설그룹, 공정준수·안전관리 우수협력사 선정…계약보증 면제·입...",
+    "description": "중흥건설그룹은 건설 경기 침체와 원가 부담 증가 등으로 어려움을 겪는 협력사들을 위해 다양한 지원 제도를 운영하고 있다. 주요 지원 내용은 우수협력사 입찰 인센티브와 협력사 임직원 자녀 장학금, 핵심인력...",
+    "date": "Wed, 23 Dec 2026 15:54:00 +0900",
+    "link": "https://www.updownnews.co.kr/news/articleView.html?idxno=320172",
+    "stocks": [
+      {
+        "name": "코스피",
+        "result": "하락",
+        "change_pct": -1.26,
+        "prev_close": 5290.34,
+        "curr_close": 5223.44
+      }
+    ]
+  },
+  {
+    "title": "㈜대원 ‘김포 칸타빌 에디션’, 김포 취약계층 후원 위한 ‘도네이션 ...",
+    "description": "건설 경기 침체로 업계 전반이 어려움을 겪는 상황에서도 협력사와 함께 나눔을 실천했다는 점에서 의미를 더한다. 지역사회에 미칠 공익적 효과도 기대된다. 연말연시는 한파와 고물가가 겹치면서 저소득 가구와 홀몸...",
+    "date": "Wed, 23 Dec 2026 15:54:00 +0900",
+    "link": "https://www.jasm.co.kr/news/view/329005/?sc=Naver",
+    "stocks": [
+      {
+        "name": "코스피",
+        "result": "하락",
+        "change_pct": -1.26,
+        "prev_close": 5290.34,
+        "curr_close": 5223.44
+      }
+    ]
+  },
+  {
+    "title": "‘이차전지·로봇·원전·33조 교통망’ 하나로 묶인다… 경북 동해안권...",
+    "description": "철강산업의 구조적 위기와 경기 침체라는 이중고 속에서도 개별 시·군의 한계를 넘어 첨단산업·에너지·교통망을 하나로 묶는 ‘동해안권 초광역 경제권’ 구상이 본 궤도에 올랐다. 포항 ‘3대 특화단지’와 동해안...",
+    "date": "Wed, 23 Dec 2026 15:46:00 +0900",
+    "link": "https://www.asiatime.co.kr/article/20261223500410",
+    "stocks": [
+      {
+        "name": "코스피",
+        "result": "하락",
+        "change_pct": -1.26,
+        "prev_close": 5290.34,
+        "curr_close": 5223.44
+      }
+    ]
+  },
+  {
+    "title": "일 도요타 &quot;내년 전 세계서 1천만 대 생산&quot;…하이브리드차 사상 '최대'",
+    "description": "2026년 1∼10월 중국 판매량이 경기 침체 등으로 전년 동기보다 10% 넘게 줄어든 만큼, 현지 주력인 신에너지차를 확충해 반등을 꾀합니다. 성장 시장인 인도와 브라질 등 신흥국에서는 신공장 가동 효과를...",
+    "date": "Wed, 23 Dec 2026 15:43:00 +0900",
+    "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008906928&plink=ORI&cooper=NAVER",
+    "stocks": [
+      {
+        "name": "코스피",
+        "result": "하락",
+        "change_pct": -1.26,
+        "prev_close": 5290.34,
+        "curr_close": 5223.44
+      }
+    ]
+  },
+  {
+    "title": "경부선 철도지하화 국토부 계획안 반영 등 안양시 10대 뉴스 선정",
+    "description": "▶소상공인 지원 및 지역 상권 활성화 시책 안양시는 경기 침체와 소비 위축으로 어려움을 겪는 소상공인의 경영 안정을 위해 150억 원 규모의 특례보증과 대출이자 지원을 추진했다. 아울러 '안양1번가 넘버원 페스티벌...",
+    "date": "Wed, 23 Dec 2026 15:42:00 +0900",
+    "link": "https://www.getnews.co.kr/news/articleView.html?idxno=891769",
+    "stocks": [
+      {
+        "name": "코스피",
+        "result": "하락",
+        "change_pct": -1.26,
+        "prev_close": 5290.34,
+        "curr_close": 5223.44
+      }
+    ]
+  },
+  {
+    "title": "㈜대원 '김포 칸타빌 에디션', 김포 취약계층 후원 위한 '도네이션 펍' ...",
+    "description": "건설 경기 침체로 업계 전반이 어려운 상황에서도 협력사와 함께 나눔을 실천했다는 점에서 의미를 더한다. 연말연시는 한파와 고물가가 겹치며 취약계층의 생계 부담이 커지는 시기다. 대원 측은 이번 후원금이 겨울철...",
+    "date": "Wed, 23 Dec 2026 15:42:00 +0900",
+    "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=70148",
+    "stocks": [
+      {
+        "name": "코스피",
+        "result": "하락",
+        "change_pct": -1.26,
+        "prev_close": 5290.34,
+        "curr_close": 5223.44
+      }
+    ]
+  },
+  {
+    "title": "고양시, 2027년 지역건설업계 활성화 총력… 관급공사 분할발주·민간사...",
+    "description": "고양특례시가 침체된 지역 건설경기 회복과 지역업체의 경쟁력 강화를 위해 관급공사 분할발주 검토와 대규모 개발사업 참여 확대 등 실질적인 지원책 마련에...",
+    "date": "Wed, 23 Dec 2026 15:40:00 +0900",
+    "link": "http://www.breaknews.com/1263299",
+    "stocks": [
+      {
+        "name": "코스피",
+        "result": "하락",
+        "change_pct": -1.26,
+        "prev_close": 5290.34,
+        "curr_close": 5223.44
+      }
+    ]
+  },
+  {
+    "title": "[패트롤]경주시-대구시의회-대구남구-수성구-경북문화관광공사-대구시...",
+    "description": "특히 섬유산업 경기 침체와 환경관리 비용 증가로 어려움을 겪는 기업의 현실을 고려해 배출기준 강화와 기술·재정 지원을 병행해야 한다는 의견도 나왔다. 전문가들은 악취 방지시설의 설치뿐 아니라 지속적인...",
+    "date": "Wed, 23 Dec 2026 15:40:00 +0900",
+    "link": "https://www.ekn.kr/web/view.php?key=20261223020597367",
+    "stocks": [
+      {
+        "name": "코스피",
+        "result": "하락",
+        "change_pct": -1.26,
+        "prev_close": 5290.34,
+        "curr_close": 5223.44
+      }
+    ]
+  },
+  {
+    "title": "고양시, 소규모 주거용 위반건축물 양성화 추진… 2028년 6월까지 한시적...",
+    "description": "이번 특별조치법은 경기 침체와 경제적 부담 등으로 위법 사항을 자진 시정하기 어려웠던 소규모 주거용 건축물에 합법적인 사용승인 기회를 제공하기 위해...",
+    "date": "Wed, 23 Dec 2026 15:40:00 +0900",
+    "link": "http://www.breaknews.com/1263300",
+    "stocks": [
+      {
+        "name": "코스피",
+        "result": "하락",
+        "change_pct": -1.26,
+        "prev_close": 5290.34,
+        "curr_close": 5223.44
+      }
+    ]
+  },
+  {
+    "title": "중흥건설그룹, '우수협력사 선정 및 포상'…파트너십 지원 확대",
+    "description": "이번 시상식은 고물가/고금리 기조와 건설 경기 침체 등 어려운 산업 환경 속에서도 중흥건설그룹과 긴밀한 협력 관계를 바탕으로 현장 품질 향상과 무재해 달성에 기여한 협력사에 감사의 뜻을 마련했다. 중흥건설그룹은...",
+    "date": "Wed, 23 Dec 2026 15:38:00 +0900",
+    "link": "https://www.100ssd.co.kr/news/articleView.html?idxno=215616",
+    "stocks": [
+      {
+        "name": "코스피",
+        "result": "하락",
+        "change_pct": -1.26,
+        "prev_close": 5290.34,
+        "curr_close": 5223.44
+      }
+    ]
+  },
+  {
+    "title": "경산시, 지역경제 활성화 '최우수상'…&quot;맞춤형 지원시책 성과&quot;",
+    "description": "시는 고물가와 경기침체 등 어려운 경제 여건 속에서도 소상공인의 경영안정과 지역경제 회복을 위해 다양한 지원시책을 적극 추진해 왔다. 특히 △소상공인 특례보증 및 이차보전 지원 △골목형상점가 발굴 및 지정...",
+    "date": "Wed, 23 Dec 2026 15:36:00 +0900",
+    "link": "https://www.dkilbo.com/news/articleView.html?idxno=565661",
+    "stocks": [
+      {
+        "name": "코스피",
+        "result": "하락",
+        "change_pct": -1.26,
+        "prev_close": 5290.34,
+        "curr_close": 5223.44
+      }
+    ]
+  },
+  {
+    "title": "日도요타, 내년 세계 생산 1천만대 계획…하이브리드차 사상 최대",
+    "description": "중국에서 현지 기술진이 개발을 주도한 전기차(EV) 등 '신에너지차'를 라인업에 추가해 2027년 후반에 생산을 늘릴 계획인데, 2026년 1∼10월 중국 판매량이 경기 침체 등으로 전년 동기보다 10% 넘게 줄어든 만큼, 현지...",
+    "date": "Wed, 23 Dec 2026 15:33:00 +0900",
+    "link": "https://biz.sbs.co.kr/article_hub/20000354674?division=NAVER",
+    "stocks": [
+      {
+        "name": "코스피",
+        "result": "하락",
+        "change_pct": -1.26,
+        "prev_close": 5290.34,
+        "curr_close": 5223.44
+      }
+    ]
+  },
+  {
+    "title": "강원특별자치도, 소상공인 2500억원 역대 최다 지원",
+    "description": "강원특별자치도가 경기침체와 고금리로 어려움을 겪고 있는 소상공인들을 2027년 역대 최대 규모로 지원한다. 도는 소상공인의 경영 위기 극복과 안정적인 생업 기반 마련을 위해 내년도 소상공인 경영안정자금...",
+    "date": "Wed, 23 Dec 2026 15:31:00 +0900",
+    "link": "https://biz.heraldcorp.com/article/10977868?ref=naver",
+    "stocks": [
+      {
+        "name": "코스피",
+        "result": "하락",
+        "change_pct": -1.26,
+        "prev_close": 5290.34,
+        "curr_close": 5223.44
+      }
+    ]
+  },
+  {
+    "title": "강원도, 소상공인 경영안정자금 2500억 원으로 확대…역대 최대",
+    "description": "경기 침체와 고금리로 자금난을 겪는 소상공인의 금융 부담을 낮추기 위해 올해보다 500억 원을 증액한다. 23일 강원도에 따르면 이날 오후 도청 신관 대회의실에서 7개 금융기관, 강원신용보증재단과 '2027년...",
+    "date": "Wed, 23 Dec 2026 15:31:00 +0900",
+    "link": "https://news.tf.co.kr/read/national/2404529.htm",
+    "stocks": [
+      {
+        "name": "코스피",
+        "result": "하락",
+        "change_pct": -1.26,
+        "prev_close": 5290.34,
+        "curr_close": 5223.44
+      }
+    ]
+  },
+  {
+    "title": "고금리 버팀목 ‘역대 최대’로 키운다…강원도, 내년 소상공인 자금 2...",
+    "description": "아시아투데이 김철수 기자 = 경기침체와 고금리라는 이중고 속에서 묵묵히 골목상권을 지켜온 강원 지역 소상공인들을 위해 역대 최대 규모의 금융 안전망이 펼쳐진다. 자금난으로 애태우는 영세 자영업자들의 숨통을...",
+    "date": "Wed, 23 Dec 2026 15:30:00 +0900",
+    "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261223010009525",
+    "stocks": [
+      {
+        "name": "코스피",
+        "result": "하락",
+        "change_pct": -1.26,
+        "prev_close": 5290.34,
+        "curr_close": 5223.44
+      }
+    ]
+  },
+  {
+    "title": "강원도, 소상공인에 역대 최대 2500억 푼다",
+    "description": "강원특별자치도가 경기침체와 고금리로 어려움을 겪는 소상공인을 위해 내년 경영안정자금을 역대 최대 2500억원으로 확대한다. 이날 도청 신관 대회의실에서 농협·신한·국민·우리·하나은행, 카카오뱅크...",
+    "date": "Wed, 23 Dec 2026 15:30:00 +0900",
+    "link": "https://www.newsis.com/view/NISX20261223_0003921033",
+    "stocks": [
+      {
+        "name": "코스피",
+        "result": "하락",
+        "change_pct": -1.26,
+        "prev_close": 5290.34,
+        "curr_close": 5223.44
+      }
+    ]
+  },
+  {
+    "title": "아침 7시 버스정류장에 깜짝 산타…광주 서구 출근길에 핫팩",
+    "description": "행사를 마련한 사랑의 몰래산타 광주본부(상임대표 김태진)는 고물가와 경기 침체 속에서도 일터로 향하는 시민들을 응원하고자 출근 시간에 맞춰 정류장을 찾았다. 사실 이 행사는 지난 2006년부터 20여년간 이어온 작은...",
+    "date": "Wed, 23 Dec 2026 15:28:00 +0900",
+    "link": "https://view.asiae.co.kr/article/2026122315251135024",
+    "stocks": [
+      {
+        "name": "코스피",
+        "result": "하락",
+        "change_pct": -1.26,
+        "prev_close": 5290.34,
+        "curr_close": 5223.44
+      }
+    ]
+  },
+  {
+    "title": "함양군의원 월정수당 27% 인상 후폭풍… 도지사 재의 요구",
+    "description": "시민연대 등은 경기 침체로 군민들이 어려움을 겪는 시기에 의정비를 대폭 올린 군의회를 비판하는 한편 주민 의견 수렴 과정에서 진행된 설문조사 내용을 강하게 문제 삼았다. 이들은 “의정비심의위원회에서 결정한...",
+    "date": "Wed, 23 Dec 2026 15:28:00 +0900",
+    "link": "https://www.busan.com/view/busan/view.php?code=2026122314591613434",
+    "stocks": [
+      {
+        "name": "코스피",
+        "result": "하락",
+        "change_pct": -1.26,
+        "prev_close": 5290.34,
+        "curr_close": 5223.44
+      }
+    ]
+  },
+  {
+    "title": "&quot;영동권 소외 엄중히 인식해야&quot;…강릉시, 공공기관 이전 반발",
+    "description": "강릉시는 영동권이 인구 감소와 청년층 유출, 경기 침체로 지역소멸 위기에 놓여 새로운 성장동력이 절실하다는 점을 강조했다. 이를 위해 공공기관 유치위원회와 범시민추진단을 꾸리고 문화·관광·해양·교통 등...",
+    "date": "Wed, 23 Dec 2026 15:25:00 +0900",
+    "link": "https://www.fnnews.com/news/202612231522387150",
+    "stocks": [
+      {
+        "name": "코스피",
+        "result": "하락",
+        "change_pct": -1.26,
+        "prev_close": 5290.34,
+        "curr_close": 5223.44
+      }
+    ]
+  },
+  {
+    "title": "현대비앤지스틸 17.97% 상승, 성림첨단산업 지분 투자 확대",
+    "description": "연간 실적에서 본업의 판매량과 수익성이 회복됐는지 확인할 수 있다. 성림첨단산업 투자 성과는 피투자기업의 실적과 회계 반영 내역을 함께 봐야 파악할 수 있다.",
+    "date": "Wed, 23 Dec 2026 15:52:00 +0900",
+    "link": "https://www.job-post.co.kr/news/articleView.html?idxno=247514",
+    "stocks": [
+      {
+        "name": "코스피",
+        "result": "하락",
+        "change_pct": -1.26,
+        "prev_close": 5290.34,
+        "curr_close": 5223.44
+      }
+    ]
+  },
+  {
+    "title": "KT인베스트먼트, 역대 최대 800억원 펀드 결성...11월 관심도 전월비 급...",
+    "description": "누적 회수 실적은 기업공개 11건, 인수합병 9건 등 20건이다. 유망 기업 발굴이 KT그룹의 전략적 투자로 이어진 사례도 있다. 리벨리온은 KT와 KT클라우드의 600억원 투자로, 메가존클라우드는 KT의 1300억원 투자로...",
+    "date": "Wed, 23 Dec 2026 15:48:00 +0900",
+    "link": "https://www.thebigdata.co.kr/view.php?ud=202612231341339722d0a8833aad_23",
+    "stocks": [
+      {
+        "name": "코스피",
+        "result": "하락",
+        "change_pct": -1.26,
+        "prev_close": 5290.34,
+        "curr_close": 5223.44
+      }
+    ]
+  },
+  {
+    "title": "한국환경산업협회, 녹색산업체 44개사 해외진출 지원…수출실적 810억 원",
+    "description": "협회는 올해 녹색산업체 44개사의 해외진출을 지원했으며 참여 기업의 수출실적은 약 810억 원으로 집계됐다고 밝혔다. 이 사업은 수출 성장잠재력이 높은 녹색산업체를 대상으로 해외진출 전략 수립, 해외 인증 취득...",
+    "date": "Wed, 23 Dec 2026 15:48:00 +0900",
+    "link": "https://www.khan.co.kr/article/202612231548018",
+    "stocks": [
+      {
+        "name": "코스피",
+        "result": "하락",
+        "change_pct": -1.26,
+        "prev_close": 5290.34,
+        "curr_close": 5223.44
+      }
+    ]
+  },
+  {
+    "title": "국민대 앵커사업단, ‘2026 산학연협력 페스티벌’ 개최",
+    "description": "수상 기업은 프로그램 참여도 및 적극성, 산학협력 운영 실적, 기업 지원에 따른 성과와 기대효과, 지역 산업체와의 협력 확대 기여도 등을 평가해 선정했다. 이와 함께 ‘AI 에이전트의 발전과 필요 역량 변화’를 주제로...",
+    "date": "Wed, 23 Dec 2026 15:41:00 +0900",
+    "link": "https://www.joongang.co.kr/article/25490223",
+    "stocks": [
+      {
+        "name": "코스피",
+        "result": "하락",
+        "change_pct": -1.26,
+        "prev_close": 5290.34,
+        "curr_close": 5223.44
+      }
+    ]
+  },
+  {
+    "title": "정보보호산업 '20조 시대' 열렸지만…웃지 못하는 업계",
+    "description": "보고서에 담긴 개별 기업 실적 인식은 전체 매출 흐름과 엇갈린다. 매출 현황 인식 조사에서 2025년 매출이 전년보다 '감소했다'는 응답은 정보보안 38.5%, 물리보안 38.1%였다. '증가했다'는 응답(정보보안 34.9...",
+    "date": "Wed, 23 Dec 2026 15:36:00 +0900",
+    "link": "https://www.itdaily.kr/news/articleView.html?idxno=243900",
+    "stocks": [
+      {
+        "name": "코스피",
+        "result": "하락",
+        "change_pct": -1.26,
+        "prev_close": 5290.34,
+        "curr_close": 5223.44
+      }
+    ]
+  },
+  {
+    "title": "KT인베스트먼트, 800억 원 규모 AI 펀드 조성",
+    "description": "누적 투자금 회수 실적은 기업공개 11건, 인수합병 9건 등 총 20건이며 이 중 10건이 AI 관련 기업에서 나왔다. 유망 기술 기업에 대한 초기 투자는 KT그룹의 전략적 투자와 사업 협력으로 이어진 바 있다....",
+    "date": "Wed, 23 Dec 2026 15:36:00 +0900",
+    "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633407",
+    "stocks": [
+      {
+        "name": "코스피",
+        "result": "하락",
+        "change_pct": -1.26,
+        "prev_close": 5290.34,
+        "curr_close": 5223.44
+      }
+    ]
+  },
+  {
+    "title": "증권가, 내년 코스피 최대 9000 전망... AI·반도체가 증시 좌우",
+    "description": "애널리스트들도 금리 안정과 외국인 수급 개선, 기업 실적 회복이 맞물리면서 국내 증시의 반등 가능성이 커질 것으로 분석했다. 신승진 삼성증권 리서치센터 투자정보팀장은 AI에 대한 시장의 경계심이 높아진...",
+    "date": "Wed, 23 Dec 2026 15:32:00 +0900",
+    "link": "https://www.mediawatch.kr/news/article.html?no=262244",
+    "stocks": [
+      {
+        "name": "코스피",
+        "result": "하락",
+        "change_pct": -1.26,
+        "prev_close": 5290.34,
+        "curr_close": 5223.44
+      }
+    ]
+  },
+  {
+    "title": "한수원, 체코 두코바니 신규원전 보조기기 최초 입찰 사전공고 시작",
+    "description": "해외 원전 프로젝트에 참여해 공급 실적을 확보하면 기업의 기술 신뢰도를 높이고 향후 다른 국가의 원전 건설 및 유지보수 시장으로 사업 영역을 넓히는 데도 도움이 될 수 있다. 한수원 역시 입찰 과정에서 우수...",
+    "date": "Wed, 23 Dec 2026 15:32:00 +0900",
+    "link": "https://www.energydaily.co.kr/news/articleView.html?idxno=206475",
+    "stocks": [
+      {
+        "name": "코스피",
+        "result": "하락",
+        "change_pct": -1.26,
+        "prev_close": 5290.34,
+        "curr_close": 5223.44
+      }
+    ]
+  },
+  {
+    "title": "'탈AI 수혜'에 살아난 인도증시…외국인 자금 유치 '총력'",
+    "description": "국제유가 하락과 중동 긴장 완화 기대, 기업 실적 개선 등도 호재로 작용했다. 파이낸셜타임스(FT)에 따르면 외국인 투자자는 11월에만 인도 주식을 173억 달러(약 23조원)어치 순매수했다. 월간 기준 역대 최대 규모다....",
+    "date": "Wed, 23 Dec 2026 15:30:00 +0900",
+    "link": "https://www.ajunews.com/view/20261223145534638",
+    "stocks": [
+      {
+        "name": "코스피",
+        "result": "하락",
+        "change_pct": -1.26,
+        "prev_close": 5290.34,
+        "curr_close": 5223.44
+      }
+    ]
+  },
+  {
+    "title": "곡성군, '마을기업 정책 우수'... 인센티브 5천만 원 확보",
+    "description": "행정안전부는 마을기업 육성 및 지원 실적을 비롯해 정기점검과 보조사업 관리, 부정수급 예방활동, 정책 추진 노력 및 우수사례 등을 종합적으로 평가해 전국 37개 지자체를 선정했다. 전남광주 지역에서는 기초자치단체...",
+    "date": "Wed, 23 Dec 2026 15:30:00 +0900",
+    "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=521496",
+    "stocks": [
+      {
+        "name": "코스피",
+        "result": "하락",
+        "change_pct": -1.26,
+        "prev_close": 5290.34,
+        "curr_close": 5223.44
+      }
+    ]
+  },
+  {
+    "title": "연말 배당금 받으려면 언제까지 사야 할까?…12월 배당주 정리 [그래픽...",
+    "description": "따른 주가 변동 주의 _배당락일 이후 주가 하락 가능성 _주가 하락 폭이 배당수익을 웃돌면 전체 투자 수익률은 마이너스 _주당 배당금뿐 아니라 배당수익률, 세금, 기업 실적 및 배당 지속 가능성 확인 필요",
+    "date": "Wed, 23 Dec 2026 15:30:00 +0900",
+    "link": "https://www.etoday.co.kr/news/view/2664649",
+    "stocks": [
+      {
+        "name": "코스피",
+        "result": "하락",
+        "change_pct": -1.26,
+        "prev_close": 5290.34,
+        "curr_close": 5223.44
+      }
+    ]
+  },
+  {
+    "title": "“연준이 피벗을 하려면…” AI 순환금융 터져야 한다 [셀럽의 한 수]",
+    "description": "- 월가 22개 투자기관 평균 목표치 8250 - 금리·AI 투자·반도체 실적이 변수 - 기업 이익 증가 기대에 낙관론 우세 - 미국 AI 투자 내년에도 확대…“추가 금리 인상이 변수” Q. 내년 반도체와 AI 투자를 이어갈지 여부를...",
+    "date": "Wed, 23 Dec 2026 15:28:00 +0900",
+    "link": "https://biz.sbs.co.kr/article_hub/20000354640?division=NAVER",
+    "stocks": [
+      {
+        "name": "코스피",
+        "result": "하락",
+        "change_pct": -1.26,
+        "prev_close": 5290.34,
+        "curr_close": 5223.44
+      }
+    ]
+  },
+  {
+    "title": "삼성물산 패션부문, 매출 12% 늘 때 영업익 67% 증가…저성장 시대 수익...",
+    "description": "▲ 삼성물산 패션부문, 영업이익 66.7% 증가 [토요경제, 분석 조민규 기자] 매출 11.9% 늘 때 영업이익 66.7% 증가…수익성 개선이 실적 좌우 패션기업의 매출 성장률과 이익 증가율 사이에는 이미 상당한 차이가 나타나고...",
+    "date": "Wed, 23 Dec 2026 15:26:00 +0900",
+    "link": "https://sateconomy.co.kr/news/view/1065591991132398",
+    "stocks": [
+      {
+        "name": "삼성물산",
         "result": "상승",
-        "change_pct": 3.68,
-        "prev_close": 103200.0,
-        "curr_close": 107000.0
+        "change_pct": 1.59,
+        "prev_close": 313500.0,
+        "curr_close": 318500.0
       }
     ]
   },
   {
-    "title": "李대통령 &quot;모두의 성장에 역량 집중&quot;…중기 제조 혁신·해외 진출 지원...",
-    "description": "[사진=청와대통신사진기자단] 이재명 대통령이 사상 최대 수출 실적을 중소기업의 성장과 일자리·임금 개선으로 이어가겠다고 밝혔다. 대기업과 중소기업이 함께 성장할 수 있도록 공정한 거래 환경을 만들고...",
-    "date": "Tue, 22 Dec 2026 16:02:00 +0900",
-    "link": "https://www.ajunews.com/view/20261222154752860",
+    "title": "한화엔진, 한화오션 일감 8939억…거래 적정성은",
+    "description": "한화오션의 엔진 발주가 한화엔진의 실적과 기업가치 상승에 기여할 경우 지분구조를 통해 오너 일가도 간접적인 경제적 이익을 얻을 수 있는 구조다. 계열사 간 거래 자체가 불법은 아니다. 다만 경쟁입찰...",
+    "date": "Wed, 23 Dec 2026 15:22:00 +0900",
+    "link": "http://www.newskr.kr/news/articleView.html?idxno=109212",
     "stocks": [
       {
         "name": "코스피",
         "result": "하락",
-        "change_pct": -2.21,
+        "change_pct": -1.26,
         "prev_close": 5290.34,
-        "curr_close": 5173.41
+        "curr_close": 5223.44
       }
     ]
   },
   {
-    "title": "주가 맞춰야 우수 애널?…증권사 리서치규정 개편 '난항'",
-    "description": "기업의 실적 전망에 변화가 없더라도 거시경제 환경이나 수급 등 외부 요인에 따라 주가가 큰 폭으로 움직이기 때문이다. 또 다른 증권사 관계자는 &quot;내부적으로 괴리율을 관리하고 있지만 요즘 같은 장에서는 실익이 크지...",
-    "date": "Tue, 22 Dec 2026 16:00:00 +0900",
-    "link": "https://news.bizwatch.co.kr/article/market/2026/12/22/0013",
+    "title": "네이버, 공정위 '공정거래 자율준수' 평가에서 3년 연속 'AA등급' 받아",
+    "description": "AA등급은 운영체계와 실적이 우수한 기업에 주어진다. 네이버는 IT플랫폼 기업 가운데 최초로 3년 연속 AA등급을 받았다. 공정거래위원회는 우수 등급을 획득한 기업을 대상으로 인센티브를 제공한다. 최수연 네이버...",
+    "date": "Wed, 23 Dec 2026 15:22:00 +0900",
+    "link": "https://www.businesspost.co.kr/BP?command=article_view&num=455182",
     "stocks": [
       {
         "name": "코스피",
         "result": "하락",
-        "change_pct": -2.21,
+        "change_pct": -1.26,
         "prev_close": 5290.34,
-        "curr_close": 5173.41
+        "curr_close": 5223.44
       }
     ]
   },
   {
-    "title": "[마켓+] 240조 대출판 바뀐다···코리보 퇴출에 기업銀 '고심'",
-    "description": "금리 상승기 기업은행의 실적을 뒷받침했던 코리보의 퇴출이 대출금리 산정방식은 물론 중소기업 금융지원과 수익성의 균형을 맞춰온 자산·부채 관리전략 전반을 시험대에 올려놓은 셈이다. 한 은행 관계자는 &quot;각...",
-    "date": "Tue, 22 Dec 2026 15:59:00 +0900",
-    "link": "https://www.seoulfn.com/news/articleView.html?idxno=646500",
+    "title": "동서발전, 울산 도심에 분산에너지 실증 거점 조성…재생에너지 전력 직...",
+    "description": "기존 한전 요금보다 저렴한 전력 공급과 지역 일자리 창출도 동서발전이 기대 효과로 제시한 만큼, 실제 요금 절감 규모와 지역기업 참여 실적이 사업 성과를 판단하는 기준이 될 전망이다. 산업단지와 공장 지붕 등으로...",
+    "date": "Wed, 23 Dec 2026 15:20:00 +0900",
+    "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=217220",
     "stocks": [
       {
         "name": "코스피",
         "result": "하락",
-        "change_pct": -2.21,
+        "change_pct": -1.26,
         "prev_close": 5290.34,
-        "curr_close": 5173.41
+        "curr_close": 5223.44
       }
     ]
   },
   {
-    "title": "머스크, 미국 아동 9백만명에 스페이스X 주식 2주씩 기부…트럼프 “대...",
-    "description": "증권산업금융시장협회(SIFMA) 등 금융업계 단체들은 많은 사람이 특정 종목을 보유하면 계좌 가치가 한 기업의 실적에 크게 좌우될 수 있다고 지적했다. 시장 전반에 폭넓게 투자하는 편이 장기 저축이라는 제도의...",
-    "date": "Tue, 22 Dec 2026 15:58:00 +0900",
-    "link": "https://www.hani.co.kr/arti/international/international_general/1293155.html",
+    "title": "경북 영천시, 마사회 본사 유치로 2조원대 경제 파급효과 예상",
+    "description": "관련기업 유치 실적, 지역 내 소비 증가 등을 관리할 수 있는 성과지표를 마련하고 시민들에게 추진 상황을 공개할 필요가 있다&quot;고 주장했다. 김병삼 영천시장은 &quot;마사회 본사 유치 성과는 시민들의 일자리와 소득 증가...",
+    "date": "Wed, 23 Dec 2026 15:17:00 +0900",
+    "link": "https://www.imaeil.com/page/view/2026122314254757861",
     "stocks": [
       {
         "name": "코스피",
         "result": "하락",
-        "change_pct": -2.21,
+        "change_pct": -1.26,
         "prev_close": 5290.34,
-        "curr_close": 5173.41
-      }
-    ]
-  },
-  {
-    "title": "AI 버블은 한순간에 무너지지 않는다…1969년 약세장이 보내는 경고",
-    "description": "둘째는 애널리스트들의 기업 실적 전망이 어떻게 바뀌는지다. 주요 기업들의 매출액과 이익에 대한 애널리스트들의 컨센서스가 하향 조정된다면 AI 수익화에 대한 기대가 꺾이며 증시가 어려움을 겪을 수 있다.",
-    "date": "Tue, 22 Dec 2026 15:57:00 +0900",
-    "link": "https://www.mt.co.kr/world/2026/12/22/2026122215363229327",
-    "stocks": [
-      {
-        "name": "코스피",
-        "result": "하락",
-        "change_pct": -2.21,
-        "prev_close": 5290.34,
-        "curr_close": 5173.41
-      }
-    ]
-  },
-  {
-    "title": "정부, 내년 경제성장률 3.9%…반도체 훈풍 내수로 잇는다",
-    "description": "기업 실적 개선에 따른 성과급과 배당금 지급 확대 등으로 민간소비 증가율도 올해보다 0.5%p 오른 2.3%로 높아질 것으로 예상했다. 다만 반도체 중심의 경제성장이 이어지면서 산업 간 격차가 벌어지고 성장의 혜택이...",
-    "date": "Tue, 22 Dec 2026 15:56:00 +0900",
-    "link": "https://www.newstree.kr/article/view/ntr202612220015",
-    "stocks": [
-      {
-        "name": "코스피",
-        "result": "하락",
-        "change_pct": -2.21,
-        "prev_close": 5290.34,
-        "curr_close": 5173.41
-      }
-    ]
-  },
-  {
-    "title": "역대 최고 수출에도 中企는 ‘휘청’…이소영 장관 “대·중소기업 양극...",
-    "description": "대·중소기업 간 실적 격차도 확대되는 추세다. 제조업 생산지수를 2020년 100으로 놓고 비교하면, 2026년 3분기 대기업은 129로 증가한 반면 중소기업은 91로 하락했다. 영업이익률 격차 역시 2024년 3분기 1.2%포인트에서 2026년...",
-    "date": "Tue, 22 Dec 2026 15:54:00 +0900",
-    "link": "https://biz.chosun.com/industry/business-venture/2026/12/22/W4UXPP53ANDSVEVZHYYOIWDXJI/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-    "stocks": [
-      {
-        "name": "코스피",
-        "result": "하락",
-        "change_pct": -2.21,
-        "prev_close": 5290.34,
-        "curr_close": 5173.41
-      }
-    ]
-  },
-  {
-    "title": "아파트 광고 대신 가족 이야기···롯데건설 유튜브 전략 통했다",
-    "description": "과거 건설사 유튜브는 신규 분양 단지 소개와 견본주택 안내, 기업 실적 및 사업 현황 전달 등 정보 제공에 무게를 뒀다. 하지만 소비자들의 미디어 이용 방식이 달라지면서 단순한 상품 설명만으로는 지속적인 관심과...",
-    "date": "Tue, 22 Dec 2026 15:54:00 +0900",
-    "link": "https://www.smartbizn.com/news/articleView.html?idxno=163209",
-    "stocks": [
-      {
-        "name": "코스피",
-        "result": "하락",
-        "change_pct": -2.21,
-        "prev_close": 5290.34,
-        "curr_close": 5173.41
-      }
-    ]
-  },
-  {
-    "title": "[코스닥 외국인] 에코프로 집중 매수…주성엔지니어링은 팔았다",
-    "description": "AI 반도체 성장 기대가 이어지는 가운데 개별 기업의 수주와 실적 전망에 따라 매수·매도가 차별화된 것으로 볼 수 있다. 보안과 정보기술 분야에서도 매도세가 나타났다. 드림시큐리티와 안랩, 아이씨티케이가 순매도...",
-    "date": "Tue, 22 Dec 2026 15:52:00 +0900",
-    "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516789",
-    "stocks": [
-      {
-        "name": "코스피",
-        "result": "하락",
-        "change_pct": -2.21,
-        "prev_close": 5290.34,
-        "curr_close": 5173.41
-      }
-    ]
-  },
-  {
-    "title": "&quot;1686억 베팅에 이익 기여는 170억…엔씨, 외형 성장 뒤에 숨은 '비용·현...",
-    "description": "향후 인수 기업들의 실적이 기대에 못 미치면 대규모 영업권 손상차손으로 이어질 수 있는 잠재적 뇌관이다. 같은 기간 투자자산은 7510억원에서 4870억원으로 쪼그라들었고, 기타포괄이익누계액 손실...",
-    "date": "Tue, 22 Dec 2026 15:50:00 +0900",
-    "link": "https://www.newsquest.co.kr/news/articleView.html?idxno=307615",
-    "stocks": [
-      {
-        "name": "코스피",
-        "result": "하락",
-        "change_pct": -2.21,
-        "prev_close": 5290.34,
-        "curr_close": 5173.41
-      }
-    ]
-  },
-  {
-    "title": "[한국항공서비스 리스크] 항공기 납품 36대 감소… 공항공사 풋옵션 행...",
-    "description": "한국항공서비스의 경영실적 개선 추이와 기업공개 추진 경과를 살피고 투자금 회수 계획을 구체화하도록 주문했다. 제주항공 역시 설립 당시 보유 주식 20만주에 대해 10억원 규모의 풋옵션을 부여받았다. 2018년 말...",
-    "date": "Tue, 22 Dec 2026 15:46:00 +0900",
-    "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3087935",
-    "stocks": [
-      {
-        "name": "코스피",
-        "result": "하락",
-        "change_pct": -2.21,
-        "prev_close": 5290.34,
-        "curr_close": 5173.41
+        "curr_close": 5223.44
       }
     ]
   }
